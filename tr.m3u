@@ -267,6 +267,8 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/s
 http://exchange.cdnrdn.com:9090/TR/szchd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,CNNTURKYEDEK
 http://85.117.61.84/cnnturk/index.m3u8#all
+#EXTINF:-1,CNNTURKYEDEK
+http://85.117.61.84/cnnturk/tracks-v1a1/mono.m3u8
 #EXTINF:-1,HABERTURKYEDEK
 http://45.88.139.156/yt1/ht.m3u8
 #EXTINF:-1,HABERTURKYEDEK
