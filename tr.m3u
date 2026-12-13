@@ -2149,13 +2149,151 @@ https://proud-river-e20b.pantonum1.workers.dev/bbc.m3u8
 https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungfr/playlist.m3u8
 #EXTINF:0 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt0HlPwO8VIKS7p8oHE_CBzTyx8LrN1uQdrg&s" ,LIFE TV
 
-# --- GÜNCEL ULTRA TEMİZ LİSTE (13-12-2026 04:13) --- #
-#EXTINF:-1 tvg-id="4UTV.tr@SD",4U TV
+# --- GÜNCEL ULTRA TEMİZ LİSTE (13-12-2026 16:42) --- #
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/lel5u5p4.png" group-title="ULUSAL KANALLAR",KANAL F
+https://catcast.ismailturret.workers.dev/51139.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5t2XQD4g/atv-logo.png" group-title="ULUSAL KANALLAR",ATV
+http://176.65.153.66:6001/play/a01r/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gcD1N5mX/360-tr.webp" group-title="ULUSAL KANALLAR",360
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_1080p3000000kbps/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/htJw4txs/20250809846224.png" group-title="ULUSAL KANALLAR",TV4
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/w0617e2g.png" group-title="ULUSAL KANALLAR",SAD TV
+https://zemmedya.com/sadtv/hls/yayin/index.m3u8
+#EXTINF:-1 tvg-logo="https://surmelitv.com/site-gorselleri/logo-baacf34096dc604ee73b6d63.png" group-title="ULUSAL KANALLAR",SÜRMELİ TV
+https://surmelitv.com/paylasim/canli.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/6qkkWfXk/CNN-Turk-logo-svg.webp" group-title="HABER KANALLARI",CNN TÜRK
+http://85.117.61.84/cnnturk/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.tmgrup.com.tr/apara/site/v1/i/logo-apara-new.png" group-title="HABER KANALLARI",A PARA
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/wNYG5qmZ/download.png" group-title="HABER KANALLARI",KRT
+http://exchange.cdnrdn.com:9090/TR/krthd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/ehe7qc0u.png" group-title="HABER KANALLARI",SÜPER STAR 2 NEWS
+https://supermedya.grubu.workers.dev/super_star2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.mturktv.com/wp-content/uploads/2025/04/MTurkTV.png" group-title="YEREL KANALLAR",MUĞLA TÜRK TV
+https://edge2.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/oruhgtsq.png" group-title="YEREL KANALLAR",METROPOL TV
+https://edge2.taksimbilisim.com/metropoltv/smil/metropoltv/bant1/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://r.resimlink.com/KTXLQ.png" group-title="ÇOCUK KANALLARI",CARTOON NETWORK
+http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tTPqGYfQ/In-Shot-20260816-201324998.png" group-title="MÜZİK KANALLARI",AVİVA TV
+https://yayin.santraltr.com/hls/vivatv.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY81MNb0/In-Shot-20260817-104004416.png" group-title="MÜZİK KANALLARI",DAMAR TV
+https://tvsms.club/tv.php?kanal=damar&file=.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/pdMJmJ3L/In-Shot-20260817-104443075.png" group-title="MÜZİK KANALLARI",ARABESK TV
+https://tvsms.club/tv.php?kanal=arabeskyeni&file=.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/500YyH93/In-Shot-20260817-104821525.png" group-title="MÜZİK KANALLARI",GÜÇLÜ TV
+https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gkN0Xz5x/In-Shot-20260817-105421522.png" group-title="MÜZİK KANALLARI",GENÇ SMS TV
+https://tvsms.club/tv.php?kanal=genctv&file=.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bNJrByRV/In-Shot-20260817-222454597.png" group-title="MÜZİK KANALLARI",ROSA TV
+http://yayin.santraltr.com:80/hls/rosatv.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wT8y785V/In-Shot-20260817-223255912.png" group-title="MÜZİK KANALLARI",EZO TV
+https://tvsms.site/tvz.php?kanal=ezo&file=.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FRTphFJt/In-Shot-20260817-223712033.png" group-title="MÜZİK KANALLARI",ARMA TV
+http://tvsms.club/tvz.php?kanal=arma&file=.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/zbsfydwy.png" group-title="MÜZİK KANALLARI",TVSMS
+https://yayin.santraltr.com/hls/tvsms.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/YS96tskZ/37842453-ico.png" group-title="MÜZİK KANALLARI",ERCİS TV
+https://ercistv.cdn-yayin.tr/ercistv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="MÜZİK KANALLARI",TRACE URBAN
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CUVAi4u.png" group-title="MÜZİK KANALLARI",TRACE LATİNA
+https://amg01131-tracetv-tracelatina-klowdtv-v10em.amagi.tv/playlist/amg01131-tracetv-tracelatina-klowdtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/g0r005Nj/38369606-ico.png" group-title="MÜZİK KANALLARI",KİSS TV
+https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131_output_0.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bNnv6d6Q/38883719-ico.png" group-title="MÜZİK KANALLARI",SUPER TV
+http://iptv.supertv.ro:8000/play/a001/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/444was1x.png" group-title="BELGESEL KANALLARI",SÜPER STAR 4
+https://supermedya.grubu.workers.dev/super_star4/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://ikratv.com/images/pir-muhammed-huseyin/ikrayayin.png" group-title="DİNİ KANALLAR",İKRA TV
+https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rpCBLzVS/37980698-ico.png" group-title="DİNİ KANALLAR",KANAL HAYAT
+https://cdn.fast.jwp.services/v1/channel/1_tjBgzOoJ_xdfswhOL/manifest/1.m3u8
+#EXTINF:-1 tvg-logo="https://en.aztv.az/theme/img/logo.svg" group-title="AZERBAYCAN KANALLARI",AZ TV 1
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 tvg-logo="https://atv.az/assets/images/logo_white.png" group-title="AZERBAYCAN KANALLARI",AZAD AZERBAYCAN TV
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 tvg-logo="https://www.gunaz.tv/frontend/images/logo.png" group-title="AZERBAYCAN KANALLARI",GUNAZ TV
+https://tv.gunaz.tv/hls/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1RVx99D1/37923109-ico.png" group-title="AZERBAYCAN KANALLARI",EL TV
+http://85.132.53.162:1935/live/eltv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MG34S4GL/37923348-ico.png" group-title="AZERBAYCAN KANALLARI",LİVE TV
+https://tv.mobyservice.ru/livetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/aoeisv5l.png" group-title="AZERBAYCAN KANALLARI",AZBRAİN CİNEMA
+http://80.69.59.104:8090/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FzMDRXtM/37857554-ico.png" group-title="AZERBAYCAN KANALLARI",FTV
+http://stream.ftv.az/live/ftv.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/76JQZ6DW/37923333-ico.png" group-title="AZERBAYCAN KANALLARI",AYAZ TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/480p/480p.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/di3XX5L.png" group-title="AZERBAYCAN KANALLARI",AS STAR TV
+https://live.livestreamtv.ca/azstar/ngrp:azstar/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/hjwoajnl.png" group-title="AZERBAYCAN KANALLARI",BTV HABER
+https://btvxeber.com/hls/live/main_stream.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/b/b9/20120505182024%21Show_Plus_logosu.png" group-title="AZERBAYCAN KANALLARI",SHOW
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/s2Mmp2Vm/37823830-ico.png" group-title="KÜRTÇE KANALLAR",RUDAW TV
+https://live.rudaw.net/hls/rudaw-tv/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FsGV8Szb/WAAR-TV-HD.png" group-title="KÜRTÇE KANALLAR",WAAR TV
+https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Sxv7NpWt/38510791-ico.png" group-title="KÜRTÇE KANALLAR",NÜÇE TV
+https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/j5zzXwBh/38702929-ico.png" group-title="KÜRTÇE KANALLAR",STERK TV
+https://zindi.sterk.tv/live/sterk.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PJy1GGXV/38754843-ico.png" group-title="KÜRTÇE KANALLAR",KİRKUK TV
+https://live.kirkuklive.live/hls/stream/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/jdhMT9g8/37976141-ico.png" group-title="KÜRTÇE KANALLAR",CİNEX
+https://gcinemahls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Gt64ZJsf/37957177-ico.png" group-title="KÜRTÇE KANALLAR",4U TV
 https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sxKkwwWB/37859503-ico.png" group-title="KÜRTÇE KANALLAR",MED MÜZİK TV
+http://54.36.110.140/live3/live3.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/lpzii5jj.png" group-title="KÜRTÇE KANALLAR",DENGE ZELAL TV
+https://dengetv.ozelip.com:3143/live/dengelive.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3wBV3fSn/unnamed.png" group-title="KÜRTÇE KANALLAR",AVA TV
+https://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xTwW5zNt/avafamily.png" group-title="KÜRTÇE KANALLAR",AVA FAMİLY
+https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Gh4s1fXD/Medya-Haber-Logo.webp" group-title="KÜRTÇE KANALLAR",MEDYA HABER
+https://hlspackager.akamaized.net/live/DB/MEDYA_HABER/HLS/MEDYA_HABER.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FzKg40ZJ/800-686bd49876b40-removebg-preview.png" group-title="KÜRTÇE KANALLAR",ROJAVA TV
+https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vZd8S2kH/unnamed.png" group-title="KÜRTÇE KANALLAR",RONAHİ TV
+https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
+#EXTINF:-1 tvg-logo="https://r.resimlink.com/sZlPp.png" group-title="KÜRTÇE KANALLAR",ÇIRA TV
+https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
+#EXTINF:-1 tvg-logo="https://welattv.net/files/welattv-logo-6_0.png" group-title="KÜRTÇE KANALLAR",WELAT TV
+https://stream.badinan.xyz/welat/tv/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UAbSwYA.png"" group-title="KÜRTÇE KANALLAR",KURDSAT
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UAbSwYA.png"" group-title="KÜRTÇE KANALLAR",KURDSAT NEWS
+https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="KÜRTÇE KANALLAR",SYRİA TV
+https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/3knw8cfr.png" group-title="KÜRTÇE KANALLAR",SERANİ TV
+https://square-leaf-d613.panorea1000.workers.dev/proxy?url=https://183.giatvcdn.com/ssh101/ssh101/seranitv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png" group-title="KÜRTÇE KANALLAR",MOJ TV
+https://mojhls.wns.live/hls/stream.m3u8
+#EXTINF:0 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt0HlPwO8VIKS7p8oHE_CBzTyx8LrN1uQdrg&s" ,LIFE TV
+https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
+#EXTINF:-1 tvg-id="LocalNow_beINSPORTSXTRA" tvg-logo="https://f9q4g5j6.ssl.hwcdn.net/626c3b244f859656ba284f02" ,BEIN SPORTS XTRA
+https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
+#EXTINF:0 tvg-id="TRT.MÜZİK.tr" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/082021/01_0.png?ltUx4PBAcnrPKk2agIzALKDUyHAUBcII&itok=39Tj4DyG" ,TRT MÜZIK
+https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_2542.png" ,POWERTÜRK AKUSTIK
+https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_2577.png" ,POWERTÜRK SLOW
+https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_2534.png" ,POWERTÜRK TAPTAZE
+https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.numberone.com.tr/wp-content/uploads/2017/10/ask-tv-web.jpg" ,NUMBERONE AŞK
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
 #EXTINF:-1 tvg-id="AfroturkTV.tr@SD",AFROTURK TV
 https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="AksuTV.tr@SD",AKSU TV
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
+#EXTINF:-1 tvg-id="AlmahriahTV.tr@SD",ALMAHRIAH TV
+https://starmenajo.com/hls/almahriah/index.m3u8
 #EXTINF:-1 tvg-id="AltasTV.tr@SD",ALTAS TV
 https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="AnadoluNetTV.tr@SD",ANADOLU NET TV
@@ -2168,14 +2306,14 @@ http://193.123.61.120:3000/kanal/bloomberght
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
 #EXTINF:-1 tvg-id="BRTV.tr@SD",BRTV
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.tr@SD",CARTOON NETWORK
-http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="CayTV.tr@SD",CAY TV
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="CiftciTV.tr@SD",ÇIFTÇI TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-#EXTINF:-1 tvg-id="CNNTurk.tr@SD",CNN TURK
-http://85.117.61.84/cnnturk/index.m3u8
+#EXTINF:-1 tvg-id="Cine1.tr@SD",CINE 1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-id="DHA.tr@SD",DHA
+https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 #EXTINF:-1 tvg-id="DiyarTV.tr@SD",DIYAR TV
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
 #EXTINF:-1 tvg-id="EdessaTV.tr@SD",EDESSA TV
@@ -2224,14 +2362,10 @@ https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
 #EXTINF:-1 tvg-id="KonyaOlayTV.tr@SD",KONYA OLAY TV
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
-#EXTINF:-1 tvg-id="LifeTV.tr@SD",LIFE TV
-https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
 #EXTINF:-1 tvg-id="LineTV.tr@SD",LINE TV
 https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="LuysTV.tr@SD",LUYS TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MedMuzik.tr@SD",MED MUZIK
-http://54.36.110.140/live3/live3.m3u8
 #EXTINF:-1 tvg-id="MekameleenTV.tr@SD",MEKAMELEEN TV
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MercanTV.tr@SD",MERCAN TV
@@ -2242,14 +2376,14 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 #EXTINF:-1 tvg-id="NaturalTV.tr@SD",NATURAL TV
 https://edge1.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="NOW.tr@SD",NOW
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 tvg-id="OlayTurkTV.tr@SD",OLAY TÜRK TV KAYSERI
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerDance.tr@SD",POWER DANCE
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerLove.tr@SD",POWER LOVE
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PowerTurkTV.tr@SD",POWER TURK
-https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTV.tr@SD",POWER TV
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Sat7Turk.cy@SD",SAT7 TÜRK
@@ -2296,124 +2430,30 @@ https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 #EXTINF:-1 tvg-id="VavTV.tr@SD",VAV TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MojTV.tr@SD",MOJ TV
-https://mojhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="KayiTV.tr@SD",KAYI TV
 https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
 #EXTINF:-1 tvg-id="ShowTurk.tr@SD",SHOW TURK
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
-#EXTINF:-1 tvg-id="APara.tr@SD",A PARA
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-id="KanalDDrama.tr@SD",KANAL D DRAMA
 http://38.250.174.39:8199/play/a03r/index.m3u8
 #EXTINF:-1 tvg-id="On4TV.tr@SD",ON4 TV
 https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
 #EXTINF:-1 tvg-id="OBBTV.tr@SD",OBB TV
 https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
-#EXTINF:-1,KANAL URFA
-https://edge1.socialsmart.tv/kanalurfa/bant1/playlist.m3u8
-#EXTINF:-1,KOCAELİ TV
-https://edge1.socialsmart.tv/kocaelitv/bant1/playlist.m3u8
-#EXTINF:-1,KTV KONYA
-https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/playlist.m3u8
-#EXTINF:-1,METROPOL TV
-https://edge1.socialsmart.tv/metropoltv/smil/metropoltv/bant1/chunks.m3u8?app=supersatforum
-#EXTINF:-1,MUGLA TÜRK TV
-https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8
-#EXTINF:-1,VUSLAT TV
-https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8
-#EXTINF:-1,DAMAR TV
-https://tvsms.club/tv.php?kanal=damar&file=.m3u8
-#EXTINF:-1,ARABESK TV
-https://tvsms.club/tv.php?kanal=arabeskyeni&file=.m3u8
-#EXTINF:-1,SILA TV
-https://tvsms.club/tv.php?kanal=silatv&file=.m3u8
-#EXTINF:-1,ZEYNO TV
-https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8
-#EXTINF:-1,DOST TV
-https://tvsms.club/tvz.php?kanal=dost&file=.m3u8
-#EXTINF:-1,EZO TV
-https://tvsms.club/tvz.php?kanal=ezo&file=.m3u8
-#EXTINF:-1,TOP POP TV
-https://tvsms.club/tvz.php?kanal=toppop&file=.m3u8
-#EXTINF:-1,A VİVA TV
-https://tvsms.club/tv.php?kanal=vivatv&file=.m3u8
-#EXTINF:-1,ARMA TV
-https://tvsms.club/tvz.php?kanal=arma&file=.m3u8
-#EXTINF:-1,GENC SMS TV
-https://tvsms.club/tv.php?kanal=genctv&file=.m3u8
-#EXTINF:-1,SAGLIK CHANEL
-https://live.euromediacenter.com/saglikchannel/tracks-v1a1/mono.m3u8
-#EXTINF:-1,HÜR TV
-https://live.euromediacenter.com/hurtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1,BRÜKSEL TÜRK
-https://live.euromediacenter.com/brukselturk/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="SiNEMA Tv.tr" tvg-logo="https://www.tivibu.com.tr/uploads/ChannelFiles/sinematv_logo_A0CC7C58-E100-4C18-8B8D-BF961C4F785E.png"  group-title="SiNEMA",SINEMA TV
-http://65.108.239.207/sinema/index.m3u8
-#EXTINF:-1 tvg-id="SiNEMA Tv Aile.tr" tvg-logo="https://www.tivibu.com.tr/uploads/ChannelFiles/sinemaaile_logo_B2AC3808-8447-4546-80EF-EA50B34D6089.png" group-title="SiNEMA",SINEMA AILE
-http://65.108.239.207/sinemaaile/index.m3u8
-#EXTINF:43200,TRT AVAZ
-https://tv-trtavaz.medya.trt.com.tr/master_720.m3u8
-#EXTINF:60,TRT MUZIK
-https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
-#EXTINF:33,POWER TURK TAPTAZE
-http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
-#EXTINF:-1,TH TURK HABER TV
-https://edge1.socialsmart.tv/turkhaber/bant1/chunks.m3u8
-#EXTINF:-1,HABER 61
-http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
-#EXTINF:-1,DREAM TURK
-https://live.duhnet.tv//S2/HLS_LIVE/dreamturknp/playlist.m3u8
-#EXTINF:-1,POWER LOVE
-https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1,NR 1 DAMAR
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/chunklist_b400000.m3u8?md5=api5VtN5dEXl5cvRHMQBNQ&expires=1696713505
-#EXTINF:-1,NR 1 TV
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8
-#EXTINF:-1,POWER TURK
-https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8
-#EXTINF:-1,POWER TURK SLOW
-https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-#EXTINF:-1,POWER TV AKUSTIK
-https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
-#EXTINF:-1,POWER TURK TAPTAZE
-https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
-#EXTINF:-1,POWER DANCE
-https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:-1,DIYANET TV
-http://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
-#EXTINF:-1,SEMERKAND TV
-http://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
-#EXTINF:-1,MC TV
-https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8
-#EXTINF:-1,MUKABELE TV
-https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist.m3u8
-#EXTINF:-1,BURSA LINE TV
-https://edge1.socialsmart.tv/linetv/bant1/chunks.m3u8
-#EXTINF:-1,ERCİYES TV
-https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist.m3u8
-#EXTINF:-1,GURBET 24 TV
-http://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8
-#EXTINF:-1,İKRA TV
-https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/chunks.m3u8
-#EXTINF:-1,KARDELEN TV
-https://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8
-#EXTINF:-1,KANAL 32
-https://edge1.socialsmart.tv/kanal32/bant1/chunks.m3u8
-#EXTINF:-1,BELEMTÜRK
-https://edge.socialsmart.tv/belemturktv/bant1/chunks.m3u8
-#EXTINF:-1 Yedek="https://tv-trtcocuk.medya.trt.com.tr/master_1080.m3u8" Yedek2="http://185.234.111.229:8000/play/a00b" Yedek3="https://trn03.tulix.tv/gt-trtcocuk/index.m3u8" Yedek4="https://helga.iptv2022.com/sh/trt_cocuk/tracks-v4a1/mono.ts.m3u8?filter.tracks=a1v1v2v3v4" tvg-id="TRT ÇOCUK HD.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/23/TRT_çocuk_logo.png" group-title="ULUSAL",TRT COCUK
-https://tv-trtcocuk.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 Yedek1="https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master-720p-3328.m3u8" Yedek2="https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8" tvg-id="tagesschau24.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Tagesschau24_Cornerlogo.png" group-title="ULUSAL",TAGESSCHAU 24
-https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8
-#EXTINF:-1 Yedek1="http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/15181/index.m3u8" Yedek2="https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/de/NDR_Dachmarke.png" group-title="ULUSAL",NDR
+#EXTINF:-1 tvg-id="Cine1.tr" tvg-logo="https://i.ibb.co/dsqy4ydp/logo.webp" group-title="Eglence",CINE 1 TV
+http://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-id="A.SPOR.HD.tr" tvg-logo="https://i.ibb.co/20TJ9fJW/logo.png" group-title="Spor",A SPOR
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8
+#EXTINF:-1 tvg-id="HTSpor.tr" tvg-logo="https://i.ibb.co/F0Tsz1v/htsportr.png" group-title="Spor",HT SPOR
+https://ciner-live.ercdn.net/htspor/htspor.m3u8
+#EXTINF:-1 tvg-id="KralPopTV.tr" tvg-logo="https://i.ibb.co/XrSQjckW/Kral-Poplogosu.png" group-title="Muzik",KRAL POP TV
+https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
+#EXTINF:-1 tvg-id="NDR.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/de/NDR_Dachmarke.png" group-title="Yurt Disi",NDR TV
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
-#EXTINF:-1 Yedek1="https://cdn22lhr.tamashaweb.com:8087/jazzauth/SaudiSunnah(NW)-abr/playlist.m3u8" Yedek2="https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8" tvg-logo="https://e7.pngegg.com/pngimages/758/259/png-clipart-medina-mecca-television-channel-streaming-media-others-miscellaneous-television.png" group-title="ULUSAL",MADINAH TV
-https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/saudi_sunnah-avc1_600000=2-mp4a_145600_ara=3.m3u8
-#EXTINF:-1 tvg-name="TV 8.5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tv8-5.png" tvg-country="TR" tvg-language="tur" group-title="ULUSAL",TV 8 5
-https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
-#EXTINF:-1 tvg-name="TEVE2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/teve2.png" tvg-country="TR" tvg-language="tur" group-title="ULUSAL",TEVE2
-https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2.m3u8
+#EXTINF:-1 tvg-id="tagesschau24.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Tagesschau24_Cornerlogo.png" group-title="Yurt Disi",TAGESSCHAU TV
+https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="MC.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/c/ca/20210921131744%21MC_TV_logosu.png" group-title="Yurt Disi",MC TV
+https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8
 #EXTINF:-1 tvg-id="BBCFirst.uk@Turkiye" tvg-logo="https://i.imgur.com/UBoBYUI.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,LIKE GECKO CHROME 120 0 0 0 SAFARI 537 36 GROUP TITLE ENTERTAINMENT BBC FIRST TURKIYE
 http://88.212.7.14/live/bbc_first/index.m3u8
 #EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,LIKE GECKO CHROME 149 0 0 0 SAFARI 537 3 GROUP TITLE TRAVEL RTG INT
@@ -2422,8 +2462,270 @@ http://213.91.179.28:8000/play/a0bw
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
 #EXTINF:-1 tvg-id="YOLTV.de@SD" tvg-logo="https://i.imgur.com/rTBX6lS.png" group-title="General",YOL TV
 https://live.yoltv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="bein sports haber hd" tvg-logo="https://r.resimlink.com/M9Z1ieK3gF.jpg" group-title="SPOR KANALI",BEINSPORT HABER
+http://hdlocal.de:8080/live/group-sky.ddns.net22/sH6JbvQNHVVD/10033.ts
+#EXTINF:-1 tvg-logo="https://r.resimlink.com/5Y8y9AQ1iJ.jpg" group-title="SPOR KANALI" ,BEIN SPORTS
+https://one.mariuannastluisborg.autos/hls/bs1/index.m3u8
+#EXTINF:-1 tvg-logo="https://r.resimlink.com/5Y8y9AQ1iJ.jpg" group-title="SPOR KANALI" ,BEIN SPORTS FEED2
+http://hdlocal.de:8080/live/group-sky.ddns.net22/sH6JbvQNHVVD/10042.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NYeAXXj.png" group-title="SPOR KANALI",A SPOR
+http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 tvg-name="KANAL D" tvg-logo="https://www.lyngsat-logo.com/logo/tv/kk/kanal_d_tr.png"tvg-id="" group-title="TR ULUSAL-UHD",KANAL D
+http://hdlocal.de:8080/live/group-sky.ddns.net22/sH6JbvQNHVVD/10147.ts
+#EXTINF:-1 tvg-name="FOX TV" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ff/fox_global.png"tvg-id="" group-title="TR ULUSAL-UHD",FOX TV
+http://hdlocal.de:8080/live/group-sky.ddns.net22/sH6JbvQNHVVD/10156.ts
+#EXTINF:-1 tvg-id="" tvg-name="TV8" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tv8_tr.png" group-title="TR ULUSAL-UHD",TV8
+http://hdlocal.de:8080/live/group-sky.ddns.net22/sH6JbvQNHVVD/10145.ts
+#EXTINF:-1 tvg-ID="ProSieben.de" tvg-name="|DE| PRO 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/pro-sieben-de.png" group-title="BOUQUET GERMANY",DE PRO 7
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11003
+#EXTINF:-1 tvg-ID="ProSieben.de" tvg-name="|DE| PRO 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/pro-sieben-de.png" group-title="BOUQUET GERMANY",DE PRO 7
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11004
+#EXTINF:-1 tvg-ID="DeLuxeMusic.de" tvg-name="|DE| DELUXE MUSIC HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/deluxe-music-de.png" group-title="BOUQUET GERMANY",DE DELUXE MUSIC
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11020
+#EXTINF:-1 tvg-ID="SkyKrimi.de" tvg-name="|DE| SKY KRIMI HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-krimi-alt-de.png" group-title="BOUQUET GERMANY",DE SKY KRIMI
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11022
+#EXTINF:-1 tvg-ID="KabelEinsDoku.de" tvg-name="|DE| KABEL EINS DOKU HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kabel-eins-doku-de.png" group-title="BOUQUET GERMANY",DE KABEL EINS DOKU
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11023
+#EXTINF:-1 tvg-ID="TLC.de" tvg-name="|DE| TLC HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tlc-de.png" group-title="BOUQUET GERMANY",DE TLC
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11024
+#EXTINF:-1 tvg-ID="OUTtv.de" tvg-name="|DE| SERVUS TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/servus-tv-deutchland-de.png" group-title="BOUQUET GERMANY",DE SERVUS TV
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11025
+#EXTINF:-1 tvg-ID="Waidwerk.de" tvg-name="|DE| SKY E! ENTERTAINMENT HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/e-entertainment-uk.png" group-title="BOUQUET GERMANY",DE SKY E ENTERTAINMENT
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11026
+#EXTINF:-1 tvg-ID="AnimalPlanet.de" tvg-name="|DE| ANIMAL PLANET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/animal-planet-de.png" group-title="BOUQUET GERMANY",DE ANIMAL PLANET
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11030
+#EXTINF:-1 tvg-ID="ProSieben.de" tvg-name="|DE| PRO 7 FUN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/pro-sieben-fun-de.png" group-title="BOUQUET GERMANY",DE PRO 7 FUN
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11076
+#EXTINF:-1 tvg-ID="Sixx.de" tvg-name="|DE| SIXX HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sixx-de.png" group-title="BOUQUET GERMANY",DE SIXX
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11077
+#EXTINF:-1 tvg-ID="N24Doku.de" tvg-name="|DE| N24 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/n24-doku-de.png" group-title="BOUQUET GERMANY",DE N24
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11078
+#EXTINF:-1 tvg-ID="ntv.de" tvg-name="|DE| N-TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/n24-doku-de.png" group-title="BOUQUET GERMANY",DE N TV
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11079
+#EXTINF:-1 tvg-ID="RTL.de" tvg-name="|DE| RTL I HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-de.png" group-title="BOUQUET GERMANY",DE RTL I
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11080
+#EXTINF:-1 tvg-ID="RTL2.de" tvg-name="|DE| RTL II HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-zwei-de.png" group-title="BOUQUET GERMANY",DE RTL II
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11081
+#EXTINF:-1 tvg-ID="SuperRTL.de" tvg-name="|DE| SUPER RTL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/rtl-super-de.png" group-title="BOUQUET GERMANY",DE SUPER RTL
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11082
+#EXTINF:-1 tvg-ID="RTLNitro.de" tvg-name="|DE| RTL NITRO HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/nitro-de.png" group-title="BOUQUET GERMANY",DE RTL NITRO
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11083
+#EXTINF:-1 tvg-ID="Vox.de" tvg-name="|DE| VOX HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/vox-de.png" group-title="BOUQUET GERMANY",DE VOX
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11084
+#EXTINF:-1 tvg-ID="Sat1.de" tvg-name="|DE| SAT 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sat-1-de.png" group-title="BOUQUET GERMANY",DE SAT 1
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11085
+#EXTINF:-1 tvg-ID="Sat1Gold.de" tvg-name="|DE| SAT 1 GOLD HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sat-1-gold-alt-de.png" group-title="BOUQUET GERMANY",DE SAT 1 GOLD
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11086
+#EXTINF:-1 tvg-ID="KabelEins.de" tvg-name="|DE| KABEL EINS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kabel-eins-de.png" group-title="BOUQUET GERMANY",DE KABEL EINS
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11087
+#EXTINF:-1 tvg-ID="SkyAction.de" tvg-name="|DE| SKY ONE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-one-alt-de.png" group-title="BOUQUET GERMANY",DE SKY ONE
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11089
+#EXTINF:-1 tvg-ID="NowUS.de" tvg-name="|DE| SKY CINEMA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-cinema-alt-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11090
+#EXTINF:-1 tvg-ID="NowUS.de" tvg-name="|DE| SKY CINEMA 1+ 24 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-cinema-premieren-plus24-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA 1 24
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11092
+#EXTINF:-1 tvg-ID="NowUS.de" tvg-name="|DE| SKY CINEMA 1+ 24 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-cinema-plus24-alt-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA 1 24
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11093
+#EXTINF:-1 tvg-ID="Sat1Comedy.de" tvg-name="|DE| SKY CINEMA EMOTION HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-cinema-action-alt-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA EMOTION
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11094
+#EXTINF:-1 tvg-ID="WarnerTVComedy.de" tvg-name="|DE| SKY CINEMA COMEDY HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-comedy-alt-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA COMEDY
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11095
+#EXTINF:-1 tvg-ID="SkyAtlanticHD.de" tvg-name="|DE| SKY CINEMA ATLANTIC HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-atlantic-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA ATLANTIC
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11096
+#EXTINF:-1 tvg-ID="SkyCinemaFamily.de" tvg-name="|DE| SKY CINEMA FAMILY HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-cinema-family-alt-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA FAMILY
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11021
+#EXTINF:-1 tvg-ID="SkyAction.de" tvg-name="|DE| SKY CINEMA ACTION HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-cinema-action-alt-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA ACTION
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11097
+#EXTINF:-1 tvg-ID="Sportdigitalscooore.de" tvg-name="|DE| SKY CINEMA HITS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-hits-uk.png" group-title="BOUQUET GERMANY",DE SKY CINEMA HITS
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11098
+#EXTINF:-1 tvg-ID="Waidwerk.de" tvg-name="|DE| SKY NOSTALGIE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-icon-uk.png" group-title="BOUQUET GERMANY",DE SKY NOSTALGIE
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11099
+#EXTINF:-1 tvg-ID="tagesschau24.de" tvg-name="|DE| TAGESSCHAU 24 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tagesschau24-de.png" group-title="BOUQUET GERMANY",DE TAGESSCHAU 24
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11101
+#EXTINF:-1 tvg-ID="SkyAtlanticHD.de" tvg-name="|DE| ARTE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/arte-de.png" group-title="BOUQUET GERMANY",DE ARTE
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11102
+#EXTINF:-1 tvg-ID="Universal.de" tvg-name="|DE| UNIVERSAL CHANNEL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/universal-tv-de.png" group-title="BOUQUET GERMANY",DE UNIVERSAL CHANNEL
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11103
+#EXTINF:-1 tvg-ID="WDRFernsehen.de" tvg-name="|DE| WDR HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/wdr-de.png" group-title="BOUQUET GERMANY",DE WDR
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11105
+#EXTINF:-1 tvg-ID="SWRFernsehen.de" tvg-name="|DE| SWR HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/swr-de.png" group-title="BOUQUET GERMANY",DE SWR
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11106
+#EXTINF:-1 tvg-ID="NDRFernsehen.de" tvg-name="|DE| NDR HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ndr-de.png" group-title="BOUQUET GERMANY",DE NDR
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11107
+#EXTINF:-1 tvg-ID="WarnerTVSerie.de" tvg-name="|DE| TNT SERIE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tnt-serie-de.png" group-title="BOUQUET GERMANY",DE TNT SERIE
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11109
+#EXTINF:-1 tvg-ID="SportdigitalFussball2.de" tvg-name="|DE| TNT COMEDY HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tnt-comedy-de.png" group-title="BOUQUET GERMANY",DE TNT COMEDY
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11110
+#EXTINF:-1 tvg-ID="SciFi.de" tvg-name="|DE| SYFY HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/syfy-de.png" group-title="BOUQUET GERMANY",DE SYFY
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11111
+#EXTINF:-1 tvg-ID="ZDF.de" tvg-name="|DE| ZDF HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-de.png" group-title="BOUQUET GERMANY",DE ZDF
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11112
+#EXTINF:-1 tvg-ID="ZDFinfo.de" tvg-name="|DE| ZDF INFO HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-info-de.png" group-title="BOUQUET GERMANY",DE ZDF INFO
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11113
+#EXTINF:-1 tvg-ID="ZDFneo.de" tvg-name="|DE| ZDF NEO HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-neo-de.png" group-title="BOUQUET GERMANY",DE ZDF NEO
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11114
+#EXTINF:-1 tvg-ID="SkySportAustria.de" tvg-name="|DE| ORF 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/austria/orf1-at.png" group-title="BOUQUET GERMANY",DE ORF 1
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11115
+#EXTINF:-1 tvg-ID="OUTtv.de" tvg-name="|DE| ORF 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/austria/orf2-at.png" group-title="BOUQUET GERMANY",DE ORF 2
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11116
+#EXTINF:-1 tvg-ID="sportdigital.de" tvg-name="|DE| ORF 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/austria/orf3-at.png" group-title="BOUQUET GERMANY",DE ORF 3
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11117
+#EXTINF:-1 tvg-ID="Waidwerk.de" tvg-name="|DE| SONY CHANNEL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sony-channel-de.png" group-title="BOUQUET GERMANY",DE SONY CHANNEL
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11119
+#EXTINF:-1 tvg-ID="RTLPassion.de" tvg-name="|DE| RTL PASSION HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-passion-de.png" group-title="BOUQUET GERMANY",DE RTL PASSION
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11120
+#EXTINF:-1 tvg-ID="AnimalPlanet.de" tvg-name="|DE| SKY PLANET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/planet-de.png" group-title="BOUQUET GERMANY",DE SKY PLANET
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11121
+#EXTINF:-1 tvg-ID="ComedyCentralVIVA.de" tvg-name="|DE| COMEDY CENTRAL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/comedy-central-de.png" group-title="BOUQUET GERMANY",DE COMEDY CENTRAL
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11122
+#EXTINF:-1 tvg-ID="13thStreet.de" tvg-name="|DE| 13TH STREET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/13th-street-de.png" group-title="BOUQUET GERMANY",DE 13TH STREET
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11123
+#EXTINF:-1 tvg-ID="RTL.de" tvg-name="|DE| RTL LIVING HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-living-de.png" group-title="BOUQUET GERMANY",DE RTL LIVING
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11124
+#EXTINF:-1 tvg-ID="RTLCrime.de" tvg-name="|DE| RTL CRIME HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-crime-de.png" group-title="BOUQUET GERMANY",DE RTL CRIME
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11125
+#EXTINF:-1 tvg-ID="SpiegelGeschichte.de" tvg-name="|DE| SPIEGEL GESCHICHTE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/spiegel-geschichte-de.png" group-title="BOUQUET GERMANY",DE SPIEGEL GESCHICHTE
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11126
+#EXTINF:-1 tvg-ID="Romance.de" tvg-name="|DE| ROMANCE TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/romance-tv-de.png" group-title="BOUQUET GERMANY",DE ROMANCE TV
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11153
+#EXTINF:-1 tvg-ID="phoenix.de" tvg-name="|DE| PHOENIX HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/phoenix-de.png" group-title="BOUQUET GERMANY",DE PHOENIX
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11154
+#EXTINF:-1 tvg-ID="Heimatkanal.de" tvg-name="|DE| HEIMATKANAL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/heimatkanal-de.png" group-title="BOUQUET GERMANY",DE HEIMATKANAL
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11155
+#EXTINF:-1 tvg-ID="" tvg-name="|DE| A&E HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/planete-plus-aventure-fr.png" group-title="BOUQUET GERMANY",DE A E
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11157
+#EXTINF:-1 tvg-ID="DasErste.de" tvg-name="|DE| DAS ERSTE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/das-erste-de.png" group-title="BOUQUET GERMANY",DE DAS ERSTE
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11158
+#EXTINF:-1 tvg-ID="Kinowelt.de" tvg-name="|DE| KINO WELT HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kinowelt-de.png" group-title="BOUQUET GERMANY",DE KINO WELT
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11159
+#EXTINF:-1 tvg-ID="SkyCinemaClassics.de" tvg-name="|DE| STINGRAY CLASSICA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/stingray-classica-de.png" group-title="BOUQUET GERMANY",DE STINGRAY CLASSICA
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11160
+#EXTINF:-1 tvg-ID="3sat.de" tvg-name="|DE| 3SAT HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/3sat-de.png" group-title="BOUQUET GERMANY",DE 3SAT
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11161
+#EXTINF:-1 tvg-ID="Waidwerk.de" tvg-name="|DE| AXN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/axn-white-de.png" group-title="BOUQUET GERMANY",DE AXN
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11162
+#EXTINF:-1 tvg-ID="ARTE.de" tvg-name="|DE| ARTE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/arte-de.png" group-title="BOUQUET GERMANY",DE ARTE
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11163
+#EXTINF:-1 tvg-ID="ARD-alpha.de" tvg-name="|DE| ARD ALPHA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ard-alpha-de.png" group-title="BOUQUET GERMANY",DE ARD ALPHA
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11164
+#EXTINF:-1 tvg-ID="Anixe.de" tvg-name="|DE| ANIXE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/anixe-de.png" group-title="BOUQUET GERMANY",DE ANIXE
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11165
+#EXTINF:-1 tvg-ID="Tele5.de" tvg-name="|DE| TELE 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tele-5-de.png" group-title="BOUQUET GERMANY",DE TELE 5
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11166
+#EXTINF:-1 tvg-ID="tvmainfranken.de" tvg-name="|DE| EURONEWS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/euronews-deutsch-de.png" group-title="BOUQUET GERMANY",DE EURONEWS
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11167
+#EXTINF:-1 tvg-ID="DAZN1.de" tvg-name="|DE| DAZN BAR 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn1-de.png" group-title="BOUQUET GERMANY",DE DAZN BAR 1
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11018
+#EXTINF:-1 tvg-ID="DAZN2.de" tvg-name="|DE| DAZN BAR 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn2-de.png" group-title="BOUQUET GERMANY",DE DAZN BAR 2
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11017
+#EXTINF:-1 tvg-ID="SkySportUHD.de" tvg-name="|DE| SKY SPORT NEWS HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/Sky_Sport_News_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY SPORT NEWS
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11169
+#EXTINF:-1 tvg-ID="SkySportF1.de" tvg-name="|DE| SKY SPORT F1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/2560px-Sky_Sport_F1_-_Logo_2020.svg.png" group-title="BOUQUET GERMANY",DE SKY SPORT F1
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/665030473
+#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sky_Sport_1_DE_Logo_2020.svg/2560px-Sky_Sport_1_DE_Logo_2020.svg.png" group-title="BOUQUET GERMANY",DE SKY SPORT 1
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11170
+#EXTINF:-1 tvg-ID="SkySport2.de" tvg-name="|DE| SKY SPORT 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Sky_Sport_2_DE_Logo_2020.svg/2560px-Sky_Sport_2_DE_Logo_2020.svg.png" group-title="BOUQUET GERMANY",DE SKY SPORT 2
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11171
+#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Sky_Sport_3_DE_Logo_2020.svg/2560px-Sky_Sport_3_DE_Logo_2020.svg.png" group-title="BOUQUET GERMANY",DE SKY SPORT 3
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11172
+#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 4 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Sky_Sport_4_DE_Logo_2020.svg/2560px-Sky_Sport_4_DE_Logo_2020.svg.png" group-title="BOUQUET GERMANY",DE SKY SPORT 4
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11173
+#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 5 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Sky_Sport_5_DE_Logo_2020.svg/2560px-Sky_Sport_5_DE_Logo_2020.svg.png" group-title="BOUQUET GERMANY",DE SKY SPORT 5
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11174
+#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 6 HD" tvg-logo="https://tvmetafiles.alteox.lu/file/tvmeta/uploads/logo-channel-feb96400-81e4-11e9-b43b-9d7b168e6372-250x250.png" group-title="BOUQUET GERMANY",DE SKY SPORT 6
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11175
+#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 7 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/0/04/Sky_Sport_7_HD_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY SPORT 7
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11176
+#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 9 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-icon-uk.png" group-title="BOUQUET GERMANY",DE SKY SPORT 9
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11127
+#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 10 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-icon-uk.png" group-title="BOUQUET GERMANY",DE SKY SPORT 10
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11128
+#EXTINF:-1 tvg-ID="SkySportAustria.de" tvg-name="|DE| SKY SPORT AUSTRIA 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-icon-uk.png" group-title="BOUQUET GERMANY",DE SKY SPORT AUSTRIA 1
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11129
+#EXTINF:-1 tvg-ID="Eurosport2.de" tvg-name="|DE| EUROSPORT 2 XTRA HD" tvg-logo="https://ornethd.net/wp-content/uploads/2020/05/40000000215.png" group-title="BOUQUET GERMANY",DE EUROSPORT 2 XTRA
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11133
+#EXTINF:-1 tvg-ID="Sport1HD.de" tvg-name="|DE| SPORT 1+ HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sport1-plus-de.png" group-title="BOUQUET GERMANY",DE SPORT 1
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11131
+#EXTINF:-1 tvg-ID="Eurosport1.de" tvg-name="|DE| EUROSPORT 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/eurosport-1-de.png" group-title="BOUQUET GERMANY",DE EUROSPORT 1
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11132
+#EXTINF:-1 tvg-ID="Eurosport2.de" tvg-name="|DE| EUROSPORT 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/eurosport-2-de.png" group-title="BOUQUET GERMANY",DE EUROSPORT 2
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11029
+#EXTINF:-1 tvg-ID="sportdigital.de" tvg-name="|DE| SPORT DIGITAL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-icon-uk.png" group-title="BOUQUET GERMANY",DE SPORT DIGITAL
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11134
+#EXTINF:-1 tvg-ID="Sport1HD.de" tvg-name="|DE| ORF SPORT PLUS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/austria/orf-sport-plus-at.png" group-title="BOUQUET GERMANY",DE ORF SPORT
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11135
+#EXTINF:-1 tvg-ID="MotorVision.de" tvg-name="|DE| MOTORVISION TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/motorvision-tv-de.png" group-title="BOUQUET GERMANY",DE MOTORVISION TV
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11136
+#EXTINF:-1 tvg-ID="Sport1HD.de" tvg-name="|DE| SPORT 1 US HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sport1-plus-de.png" group-title="BOUQUET GERMANY",DE SPORT 1 US
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11006
+#EXTINF:-1 tvg-ID="MYSPORTS1D.ch" tvg-name="|DE| UPC MYSPORT HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/switzerland/my-sports-un-ch.png" group-title="BOUQUET GERMANY",DE UPC MYSPORT
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11027
+#EXTINF:-1 tvg-ID="SkyBundesliga1.de" tvg-name="|DE| SKY BUNDESLIGA 1 HD" tvg-logo="https://e7.pngegg.com/pngimages/489/415/png-clipart-bundesliga-logo-bundesliga-logo-icons-logos-emojis-football.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 1
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11138
+#EXTINF:-1 tvg-ID="SkyBundesliga2.de" tvg-name="|DE| SKY BUNDESLIGA 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/8/86/Sky_Sport_Bundesliga_2_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 2
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11139
+#EXTINF:-1 tvg-ID="SkyBundesliga3.de" tvg-name="|DE| SKY BUNDESLIGA 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/d/de/Sky_Sport_Bundesliga_3_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 3
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11140
+#EXTINF:-1 tvg-ID="SkyBundesliga4.de" tvg-name="|DE| SKY BUNDESLIGA 4 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/f/f6/Sky_Sport_Bundesliga_4_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 4
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11141
+#EXTINF:-1 tvg-ID="SkyBundesliga5.de" tvg-name="|DE| SKY BUNDESLIGA 5 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/c/cd/Sky_Sport_Bundesliga_5_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 5
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11142
+#EXTINF:-1 tvg-ID="SkyBundesliga6.de" tvg-name="|DE| SKY BUNDESLIGA 6 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/a/ad/Sky_Sport_Bundesliga_6_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 6
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11143
+#EXTINF:-1 tvg-ID="SkyBundesliga7.de" tvg-name="|DE| SKY BUNDESLIGA 7 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/e/eb/Sky_Sport_Bundesliga_7_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 7
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11144
+#EXTINF:-1 tvg-ID="SkyBundesliga8.de" tvg-name="|DE| SKY BUNDESLIGA 8 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/f/f6/Sky_Sport_Bundesliga_4_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 8
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11145
+#EXTINF:-1 tvg-ID="SkyBundesliga9.de" tvg-name="|DE| SKY BUNDESLIGA 9 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/7/70/Sky_Sport_Bundesliga_9_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 9
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11146
+#EXTINF:-1 tvg-ID="SkyBundesliga10.de" tvg-name="|DE| SKY BUNDESLIGA 10 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/2/22/Sky_Sport_Bundesliga_10_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 10
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11147
+#EXTINF:-1 tvg-ID="NatGeoHD.de" tvg-name="|DE| NAT GEO HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/national-geographic-de.png" group-title="BOUQUET GERMANY",DE NAT GEO
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11149
+#EXTINF:-1 tvg-ID="NatGeoWild.de" tvg-name="|DE| NAT GEO WILD HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nat-geo-wild-de.png" group-title="BOUQUET GERMANY",DE NAT GEO WILD
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11150
+#EXTINF:-1 tvg-ID="DiscoveryChannel.de" tvg-name="|DE| DISCOVERY CHANNEL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/discovery-channel-de.png" group-title="BOUQUET GERMANY",DE DISCOVERY CHANNEL
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11151
+#EXTINF:-1 tvg-ID="Waidwerk.de" tvg-name="|DE| HISTORY CHANNEL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/history-de.png" group-title="BOUQUET GERMANY",DE HISTORY CHANNEL
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11204
+#EXTINF:-1 tvg-ID="disneychannel.de" tvg-name="|DE| DISNEY XD HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/disney-channel-fr.png" group-title="BOUQUET GERMANY",DE DISNEY XD
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11207
+#EXTINF:-1 tvg-ID="disneychannel.de" tvg-name="|DE| DISNEY JUNIOR HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/disney-jr-fr.png" group-title="BOUQUET GERMANY",DE DISNEY JUNIOR
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11208
+#EXTINF:-1 tvg-ID="disneychannel.de" tvg-name="|DE| DISNEY CHANNEL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/disney-channel-de.png" group-title="BOUQUET GERMANY",DE DISNEY CHANNEL
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11206
+#EXTINF:-1 tvg-ID="disneychannel.de" tvg-name="|DE| DISNEY CINEMAGIC HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/disney-jr-fr.png" group-title="BOUQUET GERMANY",DE DISNEY CINEMAGIC
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11209
+#EXTINF:-1 tvg-ID="CartoonNetwork.de" tvg-name="|DE| CARTOON NETWORK HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/cartoon-network-de.png" group-title="BOUQUET GERMANY",DE CARTOON NETWORK
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11028
+#EXTINF:-1 tvg-ID="Nickelodeon.de" tvg-name="|DE| NICKELODEON HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nickelodeon-de.png" group-title="BOUQUET GERMANY",DE NICKELODEON
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11210
+#EXTINF:-1 tvg-ID="Waidwerk.de" tvg-name="|DE| BOOMERANG HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/boomerang-de.png" group-title="BOUQUET GERMANY",DE BOOMERANG
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11211
+#EXTINF:-1 tvg-ID="Kika.de" tvg-name="|DE| KIKA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kika-de.png" group-title="BOUQUET GERMANY",DE KIKA
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11212
+#EXTINF:-1 tvg-ID="Sky Sport Serie A 1" tvg-name="|DE| SKY SELECT 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-select-1-alt-de.png" group-title="BOUQUET GERMANY",DE SKY SELECT 1
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11214
+#EXTINF:-1 tvg-ID="Sky Sport Serie A 2" tvg-name="|DE| SKY SELECT 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-select-2-alt-de.png" group-title="BOUQUET GERMANY",DE SKY SELECT 2
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11215
+#EXTINF:-1 tvg-ID="Sky Sport Serie A 3" tvg-name="|DE| SKY SELECT 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-select-3-alt-de.png" group-title="BOUQUET GERMANY",DE SKY SELECT 3
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11216
+#EXTINF:-1 tvg-ID="Sportdigitalscooore.de" tvg-name="|DE| SKY SELECT 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-select-4-alt-de.png" group-title="BOUQUET GERMANY",DE SKY SELECT 4
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11217
+#EXTINF:-1 tvg-ID="Sportdigitalscooore.de" tvg-name="|DE| SKY SELECT 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-select-5-alt-de.png" group-title="BOUQUET GERMANY",DE SKY SELECT 5
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11218
+#EXTINF:-1 tvg-ID="Sky Sport Serie A 1" tvg-name="|DE| SKY SELECT 6 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-select-6-alt-de.png" group-title="BOUQUET GERMANY",DE SKY SELECT 6
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11219
+#EXTINF:-1 tvg-ID="SuperRTL.de" tvg-name="|DE| RTL PLUS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-plus-de.png" group-title="BOUQUET GERMANY",DE RTL
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/265013071
+#EXTINF:-1 tvg-ID="MunchenTV.de" tvg-name="|DE| BAYER MUNCHEN TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/munchen-tv-de.png" group-title="BOUQUET GERMANY",DE BAYER MUNCHEN TV
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/265013438
+#EXTINF:-1 tvg-ID="" tvg-name="|DE| MTV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/mtv-de.png" group-title="BOUQUET GERMANY",DE MTV
+http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/265013766
 #EXTINF:0,TV 8 BUÇUK
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk_1080p.m3u8?app=tv8bucuk_web
+#EXTINF:0,A2
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8
 #EXTINF:0,TEVE 2
 https://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
 #EXTINF:0,KON
@@ -2440,16 +2742,38 @@ https://liderhaber.han686314.workers.dev/?url=https://lidertv.radyotelekom.com.t
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 #EXTINF:0,TRT BELGESEL
 http://tv-trtbelgesel.medya.trt.com.tr/master_720.m3u8
-#EXTINF:0,SINEMA TV 6
-https://host.onlineradyotv.net:8081/cine5tv/index.m3u8
 #EXTINF:0,STAR TV
 https://dogus-live.daioncdn.net/startv/playlist.m3u8
+#EXTINF:0,TV 8 5
+https://tv8.daioncdn.net/tv8bucuk/tv8bucuk_1080p.m3u8?app=tv8bucuk_web&ce=3
 #EXTINF:0,NTV
 https://dogus-live.daioncdn.net/ntv/playlist.m3u8
+#EXTINF:0,HABER 61
+http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
 #EXTINF:0,TGRT BELGESEL
 https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8?md5=yJ4adbAK5bE0F93vqFevgw&expires=1687122603
+#EXTINF:0,TRT AVAZ
+https://tv-trtavaz.medya.trt.com.tr/master_720.m3u8
+#EXTINF:0,KRAL POP TV F
+http://dygvideo.dygdigital.com/live/hls/kralpop
+#EXTINF:0,DREAM TURK
+https://live.duhnet.tv//S2/HLS_LIVE/dreamturknp/playlist.m3u8
+#EXTINF:0,NR 1 DAMAR
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/chunklist_b400000.m3u8?md5=api5VtN5dEXl5cvRHMQBNQ&expires=1696713505
+#EXTINF:0,NR 1 TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8
+#EXTINF:0,POWER DANCE
+https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:0,POWER LOVE
+https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:0,DIYANET TV
+http://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
+#EXTINF:0,SEMERKAND TV
+http://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
 #EXTINF:0,KANAL 23
 https://cdn13-kanal23.yayin.com.tr/kanal23/ngrp:kanal23/tracks-v1a1/mono.m3u8
+#EXTINF:0,VUSLAT TV
+https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8
 #EXTINF:0,ESENLER SEHIR EKRANI
 https://yayin30.haber100.com/live/sehirekrani/chunklist_w1128481069.m3u8
 #EXTINF:0,ERZURUM WEB TV
@@ -2464,38 +2788,24 @@ https://nord.ayakkabiparti.lol/mvturk/index.m3u8
 https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/telezentvchannel.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RFjW271w/37606681-ico.png" group-title="SİNEMA/DİZİ KANALLARI",BAŞKA TV
 https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/baska-tv.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/MH2xWgkV/38510246-ico.png" group-title="SİNEMA/DİZİ KANALLARI",GÖPSEN TV
-https://canli.gopsentv.com:3604/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://izmottvsc20.tvplus.com.33207/CPS/images/universal/film/logo/202506/20250602/45/2121305491855eb9542c_op_0_XL.webp" group-title="HABER KANALLARI",KANAL 23
 https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://karasu.tv/wp-content/uploads/2023/09/cropped-haber-karasu.png" group-title="HABER KANALLARI",KARASU TV
 https://ip100.radyotelekomtv.com:3579/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://vantv.tr/wp-content/uploads/2024/08/vantv-logo-scaled.png" group-title="YEREL KANALLAR",VAN TV
 https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/vantv.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/7PKcxX8S/37877700-ico.png" group-title="YEREL KANALLAR",İMPACTS TV
-https://metroturk.castpin.com/hls/metroturk/1_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pr8MhFtz/38552495-ico.png" group-title="YEREL KANALLAR",KANAL G
 https://ip44.radyotelekomtv.com:3887/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/KTXLQ.png" group-title="ÇOCUK KANALLARI",CARTOON NETWORK
 https://nord.ayakkabiparti.lol/cartoonnetwork/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/QN0jTYr6/images-removebg-preview-(2).png" group-title="MÜZİK KANALLARI",AVİVA TV
-https://yayin.santraltr.com/hls/vivatv.m3u8
 #EXTINF:-1 tvg-logo="https://ikratv.com/images/pir-muhammed-huseyin/ikrayayin.png" group-title="DİNİ KANALLAR",İKRA TV
 https://rtmp.ikratv.com/live/kanal1/v3/index.m3u8
-#EXTINF:-1 tvg-logo="https://atv.az/assets/images/logo_white.png" group-title="AZERBAYCAN KANALLARI",AZAD AZERBAYCAN TV
-https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/yYL6cLc0/CGTN-Documentary-svg.webp" group-title="YABANCI KANALLAR",CGTN DOCUMENTARY
 https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RV6pLFnG/download.jpg" group-title="RUSYA KANALLARI",PLANETA RTR
 https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist_4.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/vB422HNM/Rossiya-24-Logo-svg.webp" group-title="RUSYA KANALLARI",RUSSİA 24
 https://gtrk-volga.ru/media/hr24/stream1.m3u8
-#EXTINF:-1 tvg-logo="https://r.resimlink.com/3mXOfILsRv.png" group-title="RADYO",KRAL POP RADYO
-https://dygedge.radyotvonline.net/kralpop/playlist.m3u8?listeningSessionID=689a71670b9b8fe5_10447267_HwbwtuT7__0000001I9eN&downloadSessionID=0
-#EXTINF:-1 tvg-logo="https://r.resimlink.com/Y6aWHoUwgQ.png" group-title="RADYO",RADYO VİVA
-http://46.20.3.231:80/;
-#EXTINF:-1 tvg-logo="https://r.resimlink.com/6Uea_.webp" group-title="RADYO",KRAL FM
-https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8?listeningSessionID=689a71b34a7d0fef_650218_ELAz7Pop__000000061yg&downloadSessionID=0&listenerid=3239e3f5e40f1819ee16c17a3a5f5b3e&awparams=companionAds%3Atrue
 #EXTINF:-1 tvg-id="" tvg-name="TR:Trt 1" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/80196fc2-f4f6-4e35-ae29-7925a5885a20.png" group-title="DeaTHLesS-TV",TRT 1
 http://89.187.191.41/TRT-1-HD-TR/video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TR:Tmb" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/3d8f616d-a421-4fcd-a13a-1a29e3bbd88c.png" group-title="DeaTHLesS-TV",TMB
@@ -3004,116 +3314,76 @@ http://176.65.153.66:6003/play/a00w/index.m3u8
 http://176.65.153.66:6003/play/a00y/index.m3u8
 #EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Undefined",STAR TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
-#EXTINF:-1 tvg-id="TRTEBA.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/TRT_EBA_TV_logo.svg/960px-TRT_EBA_TV_logo.svg.png" group-title="Education",TRT EBA ORTAOKUL
-#EXTM3U
-#EXTINF:-1 tvg-id="Cine1.tr" tvg-logo="https://i.ibb.co/dsqy4ydp/logo.webp" group-title="Eglence",CINE 1 TV
-http://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
-#EXTINF:-1 tvg-id="HTSpor.tr" tvg-logo="https://i.ibb.co/F0Tsz1v/htsportr.png" group-title="Spor",HT SPOR
-https://ciner-live.ercdn.net/htspor/htspor.m3u8
-#EXTINF:-1 tvg-id="KralPopTV.tr" tvg-logo="https://i.ibb.co/XrSQjckW/Kral-Poplogosu.png" group-title="Muzik",KRAL POP TV
-https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
-#EXTINF:-1 tvg-id="SyriaTV.tr" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="Yurt Disi",SYRIA TV
-https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/lel5u5p4.png" group-title="ULUSAL KANALLAR",KANAL F
-https://catcast.ismailturret.workers.dev/51139.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/5t2XQD4g/atv-logo.png" group-title="ULUSAL KANALLAR",ATV
-http://176.65.153.66:6001/play/a01r/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/gcD1N5mX/360-tr.webp" group-title="ULUSAL KANALLAR",360
-https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_1080p3000000kbps/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/htJw4txs/20250809846224.png" group-title="ULUSAL KANALLAR",TV4
-https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/w0617e2g.png" group-title="ULUSAL KANALLAR",SAD TV
-https://zemmedya.com/sadtv/hls/yayin/index.m3u8
-#EXTINF:-1 tvg-logo="https://surmelitv.com/site-gorselleri/logo-baacf34096dc604ee73b6d63.png" group-title="ULUSAL KANALLAR",SÜRMELİ TV
-https://surmelitv.com/paylasim/canli.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/wNYG5qmZ/download.png" group-title="HABER KANALLARI",KRT
-http://exchange.cdnrdn.com:9090/TR/krthd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/ehe7qc0u.png" group-title="HABER KANALLARI",SÜPER STAR 2 NEWS
-https://supermedya.grubu.workers.dev/super_star2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.mturktv.com/wp-content/uploads/2025/04/MTurkTV.png" group-title="YEREL KANALLAR",MUĞLA TÜRK TV
-https://edge2.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/oruhgtsq.png" group-title="YEREL KANALLAR",METROPOL TV
-https://edge2.taksimbilisim.com/metropoltv/smil/metropoltv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/bNJrByRV/In-Shot-20260817-222454597.png" group-title="MÜZİK KANALLARI",ROSA TV
-http://yayin.santraltr.com:80/hls/rosatv.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/wT8y785V/In-Shot-20260817-223255912.png" group-title="MÜZİK KANALLARI",EZO TV
-https://tvsms.site/tvz.php?kanal=ezo&file=.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/FRTphFJt/In-Shot-20260817-223712033.png" group-title="MÜZİK KANALLARI",ARMA TV
-http://tvsms.club/tvz.php?kanal=arma&file=.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/zbsfydwy.png" group-title="MÜZİK KANALLARI",TVSMS
-https://yayin.santraltr.com/hls/tvsms.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/YS96tskZ/37842453-ico.png" group-title="MÜZİK KANALLARI",ERCİS TV
-https://ercistv.cdn-yayin.tr/ercistv/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/lelquuhz.png" group-title="MÜZİK KANALLARI",ESMA TV
-https://217.117.29.109/canım/hls/esma_tv/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="MÜZİK KANALLARI",TRACE URBAN
-https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CUVAi4u.png" group-title="MÜZİK KANALLARI",TRACE LATİNA
-https://amg01131-tracetv-tracelatina-klowdtv-v10em.amagi.tv/playlist/amg01131-tracetv-tracelatina-klowdtv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/g0r005Nj/38369606-ico.png" group-title="MÜZİK KANALLARI",KİSS TV
-https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131_output_0.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/bNnv6d6Q/38883719-ico.png" group-title="MÜZİK KANALLARI",SUPER TV
-http://iptv.supertv.ro:8000/play/a001/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/444was1x.png" group-title="BELGESEL KANALLARI",SÜPER STAR 4
-https://supermedya.grubu.workers.dev/super_star4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/rpCBLzVS/37980698-ico.png" group-title="DİNİ KANALLAR",KANAL HAYAT
-https://cdn.fast.jwp.services/v1/channel/1_tjBgzOoJ_xdfswhOL/manifest/1.m3u8
-#EXTINF:-1 tvg-logo="https://en.aztv.az/theme/img/logo.svg" group-title="AZERBAYCAN KANALLARI",AZ TV 1
-https://operativmm.az/tvs/az/stream9/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/1RVx99D1/37923109-ico.png" group-title="AZERBAYCAN KANALLARI",EL TV
-http://85.132.53.162:1935/live/eltv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/MG34S4GL/37923348-ico.png" group-title="AZERBAYCAN KANALLARI",LİVE TV
-https://tv.mobyservice.ru/livetv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/aoeisv5l.png" group-title="AZERBAYCAN KANALLARI",AZBRAİN CİNEMA
-http://80.69.59.104:8090/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/FzMDRXtM/37857554-ico.png" group-title="AZERBAYCAN KANALLARI",FTV
-http://stream.ftv.az/live/ftv.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/76JQZ6DW/37923333-ico.png" group-title="AZERBAYCAN KANALLARI",AYAZ TV
-https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/480p/480p.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/di3XX5L.png" group-title="AZERBAYCAN KANALLARI",AS STAR TV
-https://live.livestreamtv.ca/azstar/ngrp:azstar/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/hjwoajnl.png" group-title="AZERBAYCAN KANALLARI",BTV HABER
-https://btvxeber.com/hls/live/main_stream.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/b/b9/20120505182024%21Show_Plus_logosu.png" group-title="AZERBAYCAN KANALLARI",SHOW
-https://rtmp.showplus.tv/hls/myshow.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/fLNz3ZXp/38754821-ico.png" group-title="KÜRTÇE KANALLAR",JİN TV
-https://live.jintv.org/medialive/jintv.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/s2Mmp2Vm/37823830-ico.png" group-title="KÜRTÇE KANALLAR",RUDAW TV
-https://live.rudaw.net/hls/rudaw-tv/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/FsGV8Szb/WAAR-TV-HD.png" group-title="KÜRTÇE KANALLAR",WAAR TV
-https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Sxv7NpWt/38510791-ico.png" group-title="KÜRTÇE KANALLAR",NÜÇE TV
-https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/j5zzXwBh/38702929-ico.png" group-title="KÜRTÇE KANALLAR",STERK TV
-https://zindi.sterk.tv/live/sterk.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/PJy1GGXV/38754843-ico.png" group-title="KÜRTÇE KANALLAR",KİRKUK TV
-https://live.kirkuklive.live/hls/stream/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/jdhMT9g8/37976141-ico.png" group-title="KÜRTÇE KANALLAR",CİNEX
-https://gcinemahls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/lpzii5jj.png" group-title="KÜRTÇE KANALLAR",DENGE ZELAL TV
-https://dengetv.ozelip.com:3143/live/dengelive.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/3wBV3fSn/unnamed.png" group-title="KÜRTÇE KANALLAR",AVA TV
-https://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/xTwW5zNt/avafamily.png" group-title="KÜRTÇE KANALLAR",AVA FAMİLY
-https://familyhls.avatv.live/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Gh4s1fXD/Medya-Haber-Logo.webp" group-title="KÜRTÇE KANALLAR",MEDYA HABER
-https://hlspackager.akamaized.net/live/DB/MEDYA_HABER/HLS/MEDYA_HABER.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/FzKg40ZJ/800-686bd49876b40-removebg-preview.png" group-title="KÜRTÇE KANALLAR",ROJAVA TV
-https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/vZd8S2kH/unnamed.png" group-title="KÜRTÇE KANALLAR",RONAHİ TV
-https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
-#EXTINF:-1 tvg-logo="https://r.resimlink.com/sZlPp.png" group-title="KÜRTÇE KANALLAR",ÇIRA TV
-https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
-#EXTINF:-1 tvg-logo="https://welattv.net/files/welattv-logo-6_0.png" group-title="KÜRTÇE KANALLAR",WELAT TV
-https://stream.badinan.xyz/welat/tv/chunklist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UAbSwYA.png"" group-title="KÜRTÇE KANALLAR",KURDSAT
-https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UAbSwYA.png"" group-title="KÜRTÇE KANALLAR",KURDSAT NEWS
-https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/3knw8cfr.png" group-title="KÜRTÇE KANALLAR",SERANİ TV
-https://square-leaf-d613.panorea1000.workers.dev/proxy?url=https://183.giatvcdn.com/ssh101/ssh101/seranitv/playlist.m3u8
-#EXTINF:-1 tvg-id="LocalNow_beINSPORTSXTRA" tvg-logo="https://f9q4g5j6.ssl.hwcdn.net/626c3b244f859656ba284f02" ,BEIN SPORTS XTRA
-https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="viasatrec" tvg-name="Viasat History" tvg-logo="https://a.prectv67.lol/uploads/cache/channel_thumb/uploads/png/8ea2619561935fed906ee2278d5fa961.png" group-title="Belgesel",VIASAT HISTORY
+https://proud-river-e20b.pantonum1.workers.dev/viasathistory.m3u8
+#EXTINF:-1 tvg-id="discoverychannel" tvg-name="Discovery Channel" tvg-logo="https://img.dsmartgo.com.tr/content/r/9C/11894/Thumbnail.png" group-title="Belgesel",DISCOVERY CHANNEL
+https://proud-river-e20b.pantonum1.workers.dev/discovery.m3u8
+#EXTINF:-1,KANAL URFA
+https://edge1.socialsmart.tv/kanalurfa/bant1/playlist.m3u8
+#EXTINF:-1,KOCAELİ TV
+https://edge1.socialsmart.tv/kocaelitv/bant1/playlist.m3u8
+#EXTINF:-1,KTV KONYA
+https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/playlist.m3u8
+#EXTINF:-1,METROPOL TV
+https://edge1.socialsmart.tv/metropoltv/smil/metropoltv/bant1/chunks.m3u8?app=supersatforum
+#EXTINF:-1,MUGLA TÜRK TV
+https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8
+#EXTINF:-1,SILA TV
+https://tvsms.club/tv.php?kanal=silatv&file=.m3u8
+#EXTINF:-1,DOST TV
+https://tvsms.club/tvz.php?kanal=dost&file=.m3u8
+#EXTINF:-1,EZO TV
+https://tvsms.club/tvz.php?kanal=ezo&file=.m3u8
+#EXTINF:-1,TOP POP TV
+https://tvsms.club/tvz.php?kanal=toppop&file=.m3u8
+#EXTINF:-1,A VİVA TV
+https://tvsms.club/tv.php?kanal=vivatv&file=.m3u8
+#EXTINF:-1,ARMA TV
+https://tvsms.club/tvz.php?kanal=arma&file=.m3u8
+#EXTINF:-1,SAGLIK CHANEL
+https://live.euromediacenter.com/saglikchannel/tracks-v1a1/mono.m3u8
+#EXTINF:-1,HÜR TV
+https://live.euromediacenter.com/hurtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1,BRÜKSEL TÜRK
+https://live.euromediacenter.com/brukselturk/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="BIR TV" tvg-id="" tvg-logo="https://i.ibb.co/dDdPMWq/birtv.png" group-title="ULUSAL",BIR TV
+https://edge1.socialsmart.tv/birtv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="SiNEMA Tv.tr" tvg-logo="https://www.tivibu.com.tr/uploads/ChannelFiles/sinematv_logo_A0CC7C58-E100-4C18-8B8D-BF961C4F785E.png"  group-title="SiNEMA",SINEMA TV
+http://65.108.239.207/sinema/index.m3u8
+#EXTINF:-1 tvg-id="SiNEMA Tv Aile.tr" tvg-logo="https://www.tivibu.com.tr/uploads/ChannelFiles/sinemaaile_logo_B2AC3808-8447-4546-80EF-EA50B34D6089.png" group-title="SiNEMA",SINEMA AILE
+http://65.108.239.207/sinemaaile/index.m3u8
+#EXTINF:33,POWER TURK TAPTAZE
+http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1,TH TURK HABER TV
+https://edge1.socialsmart.tv/turkhaber/bant1/chunks.m3u8
+#EXTINF:-1,POWER TURK
+https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8
+#EXTINF:-1,MUKABELE TV
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist.m3u8
+#EXTINF:-1,BİR TV
+https://edge1.socialsmart.tv/birtv/bant1/chunks.m3u8
+#EXTINF:-1,BURSA LINE TV
+https://edge1.socialsmart.tv/linetv/bant1/chunks.m3u8
+#EXTINF:-1,ERCİYES TV
+https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist.m3u8
+#EXTINF:-1,GURBET 24 TV
+http://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8
+#EXTINF:-1,KARDELEN TV
+https://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8
+#EXTINF:-1,KANAL 32
+https://edge1.socialsmart.tv/kanal32/bant1/chunks.m3u8
+#EXTINF:-1,BELEMTÜRK
+https://edge.socialsmart.tv/belemturktv/bant1/chunks.m3u8
+#EXTINF:-1 Yedek="https://tv-trtcocuk.medya.trt.com.tr/master_1080.m3u8" Yedek2="http://185.234.111.229:8000/play/a00b" Yedek3="https://trn03.tulix.tv/gt-trtcocuk/index.m3u8" Yedek4="https://helga.iptv2022.com/sh/trt_cocuk/tracks-v4a1/mono.ts.m3u8?filter.tracks=a1v1v2v3v4" tvg-id="TRT ÇOCUK HD.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/23/TRT_çocuk_logo.png" group-title="ULUSAL",TRT COCUK
+https://tv-trtcocuk.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:-1 Yedek1="https://cdn22lhr.tamashaweb.com:8087/jazzauth/SaudiSunnah(NW)-abr/playlist.m3u8" Yedek2="https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8" tvg-logo="https://e7.pngegg.com/pngimages/758/259/png-clipart-medina-mecca-television-channel-streaming-media-others-miscellaneous-television.png" group-title="ULUSAL",MADINAH TV
+https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/saudi_sunnah-avc1_600000=2-mp4a_145600_ara=3.m3u8
+#EXTINF:-1 tvg-name="TEVE2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/teve2.png" tvg-country="TR" tvg-language="tur" group-title="ULUSAL",TEVE2
+https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2.m3u8
+#EXTINF:-1 group-title="Haber" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/KdCbonwcVLwONRDp.png" tvg-url="https://www.dha.com.tr/",DHA 1
+https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/chunklist_w630024058.m3u8
+#EXTINF:-1 group-title="Haber" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/KdCbonwcVLwONRDp.png" tvg-url="https://www.dha.com.tr/",DHA 2
+https://603c568fccdf5.streamlock.net/live2/dhaweb2/playlist.m3u8
 #EXTINF:-1 group-title="Eğlence" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/xoQvKwHmpVazrssM.png" tvg-url="https://www.tlctv.com.tr/",TLC
 https://dogus-blackout.daioncdn.net/tlctv_geoblock.smil/playlist.m3u8
 #EXTINF:-1 group-title="Müzik" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/iCHdBqrywsbKyyFo.png" tvg-url="https://www.powerapp.com.tr/",POWERTÜRK SLOW
@@ -3208,6 +3478,8 @@ https://cdn13-kanal23.yayin.com.tr/kanal23/kanal23/playlist.m3u8
 https://live.euromediacenter.com/kanal34/index.m3u8
 #EXTINF:-1 group-title="Yerel" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/UrUUDEDhrNyAMOdQ.png" tvg-url="https://kent64.com.tr/",KENT 64 TV
 http://145.239.37.125:20458/kent64/kent64/playlist.m3u8
+#EXTINF:-1 group-title="Yerel" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/soJYgFoBXIUjmNXt.png" tvg-url="https://www.kocaelitv.com.tr/",KOCAELI TV
+https://edge1.socialsmart.tv/kocaelitv/bant1/chunks.m3u8
 #EXTINF:-1 group-title="Yerel" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/cHWGdmHJjnxTvnWb.png" tvg-url="https://www.megatviskenderun.com/",MEGA TV İSKENDERUN
 http://145.239.37.125:20458/megatv/megatv/playlist.m3u8
 #EXTINF:-1 group-title="Yerel" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/vkgqoCSUIAxQBBDO.png" tvg-url="https://www.metropoltv.com.tr/",METROPOL TV
@@ -3242,8 +3514,6 @@ https://edge.kuzeykibrissmart.tv/kibrisgenctv/bant1/playlist.m3u8
 https://edge.kuzeykibrissmart.tv/kanalt/bant1/playlist.m3u8
 #EXTINF:-1 group-title="Kıbrıs" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/RQkKZbRVmbkIbzJa.png" tvg-url="https://kibristv.com/",KIBRIS TV
 https://edge.kuzeykibrissmart.tv/kibristv/bant1/playlist.m3u8
-#EXTINF:-1 group-title="Kıbrıs" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/JLPcLltNCTWGSyAU.png" tvg-url="https://kuzeykibris.tv/",KUZEY KIBRIS TV
-http://old.kuzeykibris.tv/m3u8/kktv.m3u8
 #EXTINF:-1 group-title="Kıbrıs" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/CFVLRrXfgTexQQOz.png" tvg-url="https://www.diyaloggazetesi.com/",TV 2020
 https://edge.kuzeykibrissmart.tv/tv2020/bant1/playlist.m3u8
 #EXTINF:-1 group-title="Müzik - Diğer" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/slnehcFtafsvvAvm.png" tvg-url="https://tvsms.club/",ARABESK TV
@@ -3260,662 +3530,6 @@ https://yayin.santraltr.com/hls/rosatv.m3u8
 https://yayin.santraltr.com/hls/toppop.m3u8
 #EXTINF:-1 group-title="Müzik - Diğer" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/ruJJnriKStvAyRem.png" tvg-url="https://foramuzik.com/",FORA MÜZIK
 http://145.239.37.125:20458/foramuzik/foramuzik/playlist.m3u8
-#EXTINF:-1 tvg-id="bein sports haber hd" tvg-logo="https://r.resimlink.com/M9Z1ieK3gF.jpg" group-title="SPOR KANALI",BEINSPORT HABER
-http://hdlocal.de:8080/live/group-sky.ddns.net22/sH6JbvQNHVVD/10033.ts
-#EXTINF:-1 tvg-logo="https://r.resimlink.com/5Y8y9AQ1iJ.jpg" group-title="SPOR KANALI" ,BEIN SPORTS FEED2
-http://hdlocal.de:8080/live/group-sky.ddns.net22/sH6JbvQNHVVD/10042.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NYeAXXj.png" group-title="SPOR KANALI",A SPOR
-http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 tvg-name="KANAL D" tvg-logo="https://www.lyngsat-logo.com/logo/tv/kk/kanal_d_tr.png"tvg-id="" group-title="TR ULUSAL-UHD",KANAL D
-http://hdlocal.de:8080/live/group-sky.ddns.net22/sH6JbvQNHVVD/10147.ts
-#EXTINF:-1 tvg-name="FOX TV" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ff/fox_global.png"tvg-id="" group-title="TR ULUSAL-UHD",FOX TV
-http://hdlocal.de:8080/live/group-sky.ddns.net22/sH6JbvQNHVVD/10156.ts
-#EXTINF:-1 tvg-id="" tvg-name="TV8" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tv8_tr.png" group-title="TR ULUSAL-UHD",TV8
-http://hdlocal.de:8080/live/group-sky.ddns.net22/sH6JbvQNHVVD/10145.ts
-#EXTINF:-1 tvg-id="" tvg-name="TR: A PARA FHD" tvg-logo="https://docdog.top/logo/countries/turkey/a-para-tr.png" group-title="TR | GENERAL VIP",A PARA
-http://31.43.191.125:8080/restream/restream/140817
-#EXTINF:-1 tvg-id="" tvg-name="TR: A9 TV" tvg-logo="" group-title="TR | GENERAL VIP",A9 TV
-http://31.43.191.125:8080/restream/restream/140823
-#EXTINF:-1 tvg-id="" tvg-name="TR: BBC EARTH" tvg-logo="https://docdog.top/logo/countries/turkey/bbcearth.png" group-title="TR | GENERAL VIP",BBC EARTH
-http://31.43.191.125:8080/restream/restream/140853
-#EXTINF:-1 tvg-id="" tvg-name="TR: BOOMERANG HD" tvg-logo="https://docdog.top/logo/countries/turkey/boomerang.png" group-title="TR | GENERAL VIP",BOOMERANG
-http://31.43.191.125:8080/restream/restream/140873
-#EXTINF:-1 tvg-id="" tvg-name="TR: BRT 3" tvg-logo="" group-title="TR | GENERAL VIP",BRT 3
-http://31.43.191.125:8080/restream/restream/140877
-#EXTINF:-1 tvg-id="" tvg-name="TR: CAY TV" tvg-logo="" group-title="TR | GENERAL VIP",CAY TV
-http://31.43.191.125:8080/restream/restream/140889
-#EXTINF:-1 tvg-id="" tvg-name="TR: EGE TV ( WORLD TURK )" tvg-logo="" group-title="TR | GENERAL VIP",EGE TV
-http://31.43.191.125:8080/restream/restream/140957
-#EXTINF:-1 tvg-id="" tvg-name="TR: ELAZIG KANAL FIRAT" tvg-logo="" group-title="TR | GENERAL VIP",ELAZIG KANAL FIRAT
-http://31.43.191.125:8080/restream/restream/140961
-#EXTINF:-1 tvg-id="" tvg-name="TR: EURO D HD" tvg-logo="https://docdog.top/logo/countries/turkey/euro-d-tr.png" group-title="TR | GENERAL VIP",D
-http://31.43.191.125:8080/restream/restream/140970
-#EXTINF:-1 tvg-id="" tvg-name="TR: GENC TV" tvg-logo="" group-title="TR | GENERAL VIP",GENC TV
-http://31.43.191.125:8080/restream/restream/140987
-#EXTINF:-1 tvg-id="" tvg-name="TR: HABER 61" tvg-logo="" group-title="TR | GENERAL VIP",HABER 61
-http://31.43.191.125:8080/restream/restream/140997
-#EXTINF:-1 tvg-id="" tvg-name="TR: HRT AKDENIZ TV" tvg-logo="" group-title="TR | GENERAL VIP",HRT AKDENIZ TV
-http://31.43.191.125:8080/restream/restream/141010
-#EXTINF:-1 tvg-id="" tvg-name="TR: KABE TV" tvg-logo="" group-title="TR | GENERAL VIP",KABE TV
-http://31.43.191.125:8080/restream/restream/141023
-#EXTINF:-1 tvg-id="" tvg-name="TR: KANAL 24" tvg-logo="" group-title="TR | GENERAL VIP",KANAL 24
-http://31.43.191.125:8080/restream/restream/141030
-#EXTINF:-1 tvg-id="" tvg-name="TR: KANAL 26" tvg-logo="https://docdog.top/logo/countries/turkey/kanal-26-tr.png" group-title="TR | GENERAL VIP",KANAL 26
-http://31.43.191.125:8080/restream/restream/141031
-#EXTINF:-1 tvg-id="" tvg-name="TR: KANAL 3" tvg-logo="https://docdog.top/logo/countries/turkey/kanal3-tr.png" group-title="TR | GENERAL VIP",KANAL 3
-http://31.43.191.125:8080/restream/restream/141032
-#EXTINF:-1 tvg-id="" tvg-name="TR: KANAL 33" tvg-logo="" group-title="TR | GENERAL VIP",KANAL 33
-http://31.43.191.125:8080/restream/restream/141034
-#EXTINF:-1 tvg-id="" tvg-name="TR: KANAL 360 HEVC" tvg-logo="" group-title="TR | GENERAL VIP",KANAL 360
-http://31.43.191.125:8080/restream/restream/141036
-#EXTINF:-1 tvg-id="" tvg-name="TR: KANAL 68" tvg-logo="https://docdog.top/logo/countries/turkey/kanal68.png" group-title="TR | GENERAL VIP",KANAL 68
-http://31.43.191.125:8080/restream/restream/141043
-#EXTINF:-1 tvg-id="" tvg-name="TR: KANAL 7 AVRUPA" tvg-logo="https://docdog.top/logo/countries/turkey/kanal-7-avrupa-tr.png" group-title="TR | GENERAL VIP",KANAL 7 AVRUPA
-http://31.43.191.125:8080/restream/restream/141044
-#EXTINF:-1 tvg-id="" tvg-name="TR: KANAL V" tvg-logo="" group-title="TR | GENERAL VIP",KANAL V
-http://31.43.191.125:8080/restream/restream/141058
-#EXTINF:-1 tvg-id="" tvg-name="TR: KANAL V ANTALYA" tvg-logo="" group-title="TR | GENERAL VIP",KANAL V ANTALYA
-http://31.43.191.125:8080/restream/restream/141059
-#EXTINF:-1 tvg-id="" tvg-name="TR: KARDELEN TV" tvg-logo="https://docdog.top/logo/countries/turkey/kardelen-tv-tr.png" group-title="TR | GENERAL VIP",KARDELEN TV
-http://31.43.191.125:8080/restream/restream/141062
-#EXTINF:-1 tvg-id="" tvg-name="TR: KAY TV" tvg-logo="" group-title="TR | GENERAL VIP",KAY TV
-http://31.43.191.125:8080/restream/restream/141063
-#EXTINF:-1 tvg-id="" tvg-name="TR: KIBRIS ADA TV" tvg-logo="" group-title="TR | GENERAL VIP",KIBRIS ADA TV
-http://31.43.191.125:8080/restream/restream/141067
-#EXTINF:-1 tvg-id="" tvg-name="TR: KON TV" tvg-logo="https://docdog.top/logo/countries/turkey/kon-tv-tr.png" group-title="TR | GENERAL VIP",KON TV
-http://31.43.191.125:8080/restream/restream/141071
-#EXTINF:-1 tvg-id="" tvg-name="TR: MAVIKARADENIZ TV" tvg-logo="" group-title="TR | GENERAL VIP",MAVIKARADENIZ TV
-http://31.43.191.125:8080/restream/restream/141101
-#EXTINF:-1 tvg-id="" tvg-name="TR: MEDINE TV" tvg-logo="" group-title="TR | GENERAL VIP",MEDINE TV
-http://31.43.191.125:8080/restream/restream/141105
-#EXTINF:-1 tvg-id="" tvg-name="TR: MELTEM TV" tvg-logo="" group-title="TR | GENERAL VIP",MELTEM TV
-http://31.43.191.125:8080/restream/restream/141109
-#EXTINF:-1 tvg-id="" tvg-name="TR: NOW TV FHD" tvg-logo="" group-title="TR | GENERAL VIP",NOW TV
-http://31.43.191.125:8080/restream/restream/141124
-#EXTINF:-1 tvg-id="" tvg-name="TR: NR1 AŞK" tvg-logo="" group-title="TR | GENERAL VIP",NR1 AŞK
-http://31.43.191.125:8080/restream/restream/141125
-#EXTINF:-1 tvg-id="" tvg-name="TR: NR1 DAMAR" tvg-logo="" group-title="TR | GENERAL VIP",NR1 DAMAR
-http://31.43.191.125:8080/restream/restream/141127
-#EXTINF:-1 tvg-id="" tvg-name="TR: NUMBER 1 HD" tvg-logo="" group-title="TR | GENERAL VIP",NUMBER 1
-http://31.43.191.125:8080/restream/restream/141135
-#EXTINF:-1 tvg-id="" tvg-name="TR: SOZCU TV FHD" tvg-logo="" group-title="TR | GENERAL VIP",SOZCU TV
-http://31.43.191.125:8080/restream/restream/141190
-#EXTINF:-1 tvg-id="" tvg-name="TR: TGRT BELGESEL" tvg-logo="" group-title="TR | GENERAL VIP",TGRT BELGESEL
-http://31.43.191.125:8080/restream/restream/141220
-#EXTINF:-1 tvg-id="" tvg-name="TR: TH TURK HABER HD" tvg-logo="" group-title="TR | GENERAL VIP",TH TURK HABER
-http://31.43.191.125:8080/restream/restream/141226
-#EXTINF:-1 tvg-id="" tvg-name="TR: TRT ARABIC FHD" tvg-logo="" group-title="TR | GENERAL VIP",TRT ARABIC
-http://31.43.191.125:8080/restream/restream/141246
-#EXTINF:-1 tvg-id="" tvg-name="TR: TRT COCUK FHD" tvg-logo="https://docdog.top/logo/countries/turkey/trt-cocuk-tr.png" group-title="TR | GENERAL VIP",TRT COCUK
-http://31.43.191.125:8080/restream/restream/141250
-#EXTINF:-1 tvg-id="" tvg-name="TR: TV 2" tvg-logo="" group-title="TR | GENERAL VIP",TV 2
-http://31.43.191.125:8080/restream/restream/141281
-#EXTINF:-1 tvg-id="" tvg-name="TR: TV 41" tvg-logo="https://docdog.top/logo/countries/turkey/tv41.png" group-title="TR | GENERAL VIP",TV 41
-http://31.43.191.125:8080/restream/restream/141289
-#EXTINF:-1 tvg-id="" tvg-name="TR: TV DEN" tvg-logo="" group-title="TR | GENERAL VIP",TV DEN
-http://31.43.191.125:8080/restream/restream/141298
-#EXTINF:-1 tvg-id="" tvg-name="TR: TV EM" tvg-logo="" group-title="TR | GENERAL VIP",TV EM
-http://31.43.191.125:8080/restream/restream/141299
-#EXTINF:-1 tvg-id="" tvg-name="TR: ZIRAAT TV" tvg-logo="" group-title="TR | GENERAL VIP",ZIRAAT TV
-http://31.43.191.125:8080/restream/restream/141335
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 HD*" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="TR | SPORT VIP",BEIN SPORTS 1
-http://31.43.191.125:8080/restream/restream/141359
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 FHD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="TR | SPORT VIP",BEIN SPORTS 1
-http://31.43.191.125:8080/restream/restream/141360
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 SD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="TR | SPORT VIP",BEIN SPORTS 1
-http://31.43.191.125:8080/restream/restream/141357
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 2 FHD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports2.png" group-title="TR | SPORT VIP",BEIN SPORTS 2
-http://31.43.191.125:8080/restream/restream/141362
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 4 HD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports4.png" group-title="TR | SPORT VIP",BEIN SPORTS 4
-http://31.43.191.125:8080/restream/restream/141367
-#EXTINF:-1 tvg-id="" tvg-name="TR: EUROSPORT 2 HD" tvg-logo="" group-title="TR | SPORT VIP",EUROSPORT 2
-http://31.43.191.125:8080/restream/restream/141379
-#EXTINF:-1 tvg-id="" tvg-name="TR: S SPORT+5 MAC SAATI" tvg-logo="" group-title="TR | SPORT VIP",S SPORT 5 MAC SAATI
-http://31.43.191.125:8080/restream/restream/141417
-#EXTINF:-1 tvg-id="" tvg-name="TR: SPOR SMART FHD" tvg-logo="" group-title="TR | SPORT VIP",SPOR SMART
-http://31.43.191.125:8080/restream/restream/141419
-#EXTINF:-1 tvg-id="" tvg-name="TR: TRT SPOR 2 HD" tvg-logo="" group-title="TR | SPORT VIP",TRT SPOR 2
-http://31.43.191.125:8080/restream/restream/141448
-#EXTINF:-1 tvg-id="" tvg-name="TR: TRT SPOR HD" tvg-logo="https://docdog.top/logo/countries/turkey/trt-spor-tr.png" group-title="TR | SPORT VIP",TRT SPOR
-http://31.43.191.125:8080/restream/restream/141449
-#EXTINF:-1 tvg-id="" tvg-name="TR: A SPOR" tvg-logo="https://docdog.top/logo/countries/turkey/a-spor-tr.png" group-title="TR | SPORT VIP",A SPOR
-http://31.43.191.125:8080/restream/restream/141347
-#EXTINF:-1 tvg-id="" tvg-name="TR: SALON 1 HD" tvg-logo="https://docdog.top/logo/countries/turkey/salon1.png" group-title="TR | CINEMA VIP",SALON 1
-http://31.43.191.125:8080/restream/restream/141796
-#EXTINF:-1 tvg-id="" tvg-name="TR: SINEMA DRAMA HD" tvg-logo="" group-title="TR | CINEMA VIP",SINEMA DRAMA
-http://31.43.191.125:8080/restream/restream/141800
-#EXTINF:-1 tvg-id="" tvg-name="TR: SINEMA NOSTALJIA HD" tvg-logo="" group-title="TR | CINEMA VIP",SINEMA NOSTALJIA
-http://31.43.191.125:8080/restream/restream/141804
-#EXTINF:-1 tvg-id="" tvg-name="TR: SINEMA TURK HD" tvg-logo="" group-title="TR | CINEMA VIP",SINEMA TURK
-http://31.43.191.125:8080/restream/restream/141805
-#EXTINF:-1 tvg-id="" tvg-name="TR: SINEMA TV AILE 2 FHD" tvg-logo="" group-title="TR | CINEMA VIP",SINEMA TV AILE 2
-http://31.43.191.125:8080/restream/restream/141811
-#EXTINF:-1 tvg-id="" tvg-name="TR: SINEMA TV YERLI 2 HD" tvg-logo="" group-title="TR | CINEMA VIP",SINEMA TV YERLI 2
-http://31.43.191.125:8080/restream/restream/141821
-#EXTINF:-1 tvg-id="" tvg-name="TR: SLTV ACTION HD" tvg-logo="" group-title="TR | CINEMA VIP",SLTV ACTION
-http://31.43.191.125:8080/restream/restream/141842
-#EXTINF:-1 tvg-id="" tvg-name="TR: SLTV GOLD HD" tvg-logo="" group-title="TR | CINEMA VIP",SLTV GOLD
-http://31.43.191.125:8080/restream/restream/141843
-#EXTINF:-1 tvg-id="" tvg-name="TR: SLTV KEMAL SUNAL" tvg-logo="" group-title="TR | CINEMA VIP",SLTV KEMAL SUNAL
-http://31.43.191.125:8080/restream/restream/141844
-#EXTINF:-1 tvg-id="" tvg-name="TR: SLTV KEMAL SUNAL 2" tvg-logo="" group-title="TR | CINEMA VIP",SLTV KEMAL SUNAL 2
-http://31.43.191.125:8080/restream/restream/141846
-#EXTINF:-1 tvg-id="" tvg-name="TR: SLTV YESILCAM 1" tvg-logo="" group-title="TR | CINEMA VIP",SLTV YESILCAM 1
-http://31.43.191.125:8080/restream/restream/141850
-#EXTINF:-1 tvg-id="" tvg-name="TR: SLTV YESILCAM 2" tvg-logo="" group-title="TR | CINEMA VIP",SLTV YESILCAM 2
-http://31.43.191.125:8080/restream/restream/141851
-#EXTINF:-1 tvg-id="" tvg-name="TR: SLTV YESILCAM 3" tvg-logo="" group-title="TR | CINEMA VIP",SLTV YESILCAM 3
-http://31.43.191.125:8080/restream/restream/141852
-#EXTINF:-1 tvg-id="" tvg-name="TR: YESILCAM SINEMA HD" tvg-logo="" group-title="TR | CINEMA VIP",YESILCAM SINEMA
-http://31.43.191.125:8080/restream/restream/141855
-#EXTINF:-1 tvg-id="" tvg-name="TR: DISCOVERY CHANNEL HD" tvg-logo="https://docdog.top/logo/countries/turkey/discoverychannel.png" group-title="TR | ENTERTAINMENT VIP",DISCOVERY CHANNEL
-http://31.43.191.125:8080/restream/restream/141861
-#EXTINF:-1 tvg-id="" tvg-name="TR: PLANET COCUK" tvg-logo="" group-title="TR | ENTERTAINMENT VIP",PLANET COCUK
-http://31.43.191.125:8080/restream/restream/141874
-#EXTINF:-1 tvg-id="" tvg-name="TR: VIASAT EXPLORE" tvg-logo="https://docdog.top/logo/countries/turkey/viasatexplorer.png" group-title="TR | ENTERTAINMENT VIP",VIASAT EXPLORE
-http://31.43.191.125:8080/restream/restream/141885
-#EXTINF:-1 tvg-id="" tvg-name="TR: COCUK SMART HD" tvg-logo="" group-title="TR | KIDS VIP",COCUK SMART
-http://31.43.191.125:8080/restream/restream/141897
-#EXTINF:-1 tvg-id="" tvg-name="TR: IFLIX ANIMASYON HD" tvg-logo="" group-title="TR | KIDS VIP",IFLIX ANIMASYON
-http://31.43.191.125:8080/restream/restream/141910
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT BUNDESLIGA 3 720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_BUNDESLIGA_3_720P.png" group-title="DE | BUNDESLIGA HD",DE SKY SPORT BUNDESLIGA 3
-http://31.43.191.125:8080/restream/restream/134776
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT BUNDESLIGA 5 720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_BUNDESLIGA_5_720P.png" group-title="DE | BUNDESLIGA HD",DE SKY SPORT BUNDESLIGA 5
-http://31.43.191.125:8080/restream/restream/134778
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT BUNDESLIGA 6 720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_BUNDESLIGA_6_720P.png" group-title="DE | BUNDESLIGA HD",DE SKY SPORT BUNDESLIGA 6
-http://31.43.191.125:8080/restream/restream/134779
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT BUNDESLIGA 7 720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_BUNDESLIGA_7_720P.png" group-title="DE | BUNDESLIGA HD",DE SKY SPORT BUNDESLIGA 7
-http://31.43.191.125:8080/restream/restream/134780
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT BUNDESLIGA 720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_BUNDESLIGA_720P.png" group-title="DE | BUNDESLIGA HD",DE SKY SPORT BUNDESLIGA
-http://31.43.191.125:8080/restream/restream/134781
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT BUNDESLIGA 9 720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_BUNDESLIGA_9_720P.png" group-title="DE | BUNDESLIGA HD",DE SKY SPORT BUNDESLIGA 9
-http://31.43.191.125:8080/restream/restream/134783
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT BUNDESLIGA 10 720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_BUNDESLIGA_10_720P.png" group-title="DE | BUNDESLIGA HD",DE SKY SPORT BUNDESLIGA 10
-http://31.43.191.125:8080/restream/restream/134784
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY BUNDESLIGA" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_BUNDESLIGA_HD.png" group-title="DE | BUNDESLIGA",DE SKY BUNDESLIGA
-http://31.43.191.125:8080/restream/restream/134785
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT BUNDESLIGA 1" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_BUNDESLIGA_1_HD.png" group-title="DE | BUNDESLIGA",DE SKY SPORT BUNDESLIGA 1
-http://31.43.191.125:8080/restream/restream/134786
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT BUNDESLIGA 2" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_BUNDESLIGA_2_HD.png" group-title="DE | BUNDESLIGA",DE SKY SPORT BUNDESLIGA 2
-http://31.43.191.125:8080/restream/restream/134787
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT BUNDESLIGA 5" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_BUNDESLIGA_5_HD.png" group-title="DE | BUNDESLIGA",DE SKY SPORT BUNDESLIGA 5
-http://31.43.191.125:8080/restream/restream/134790
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY CINEMA CLASSICS" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_CINEMA_CLASSICS_HD.png" group-title="DE | CINEMA SERIEN",DE SKY CINEMA CLASSICS
-http://31.43.191.125:8080/restream/restream/134811
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY CINEMA HIGHLIGHTS" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_CINEMA_HIGHLIGHTS_HD.png" group-title="DE | CINEMA SERIEN",DE SKY CINEMA HIGHLIGHTS
-http://31.43.191.125:8080/restream/restream/134813
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY CINEMA PREMIERE" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_CINEMA_PREMIERE_HD.png" group-title="DE | CINEMA SERIEN",DE SKY CINEMA PREMIERE
-http://31.43.191.125:8080/restream/restream/134814
-#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN | RED BULL TV" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_DE_RED_BULL_TV.png" group-title="DE | DAZN EVENT",DE DAZN RED BULL TV
-http://31.43.191.125:8080/restream/restream/134842
-#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN | EVENT 2" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_DE_EVENT_2.png" group-title="DE | DAZN EVENT",DE DAZN EVENT 2
-http://31.43.191.125:8080/restream/restream/134852
-#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN | EVENT 9" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_DE_EVENT_9.png" group-title="DE | DAZN EVENT",DE DAZN EVENT 9
-http://31.43.191.125:8080/restream/restream/134859
-#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN A | EVENT 5" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_A_DE_EVENT_5.png" group-title="DE | DAZN EVENT",DE DAZN A EVENT 5
-http://31.43.191.125:8080/restream/restream/134885
-#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN A | EVENT 11" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_A_DE_EVENT_11.png" group-title="DE | DAZN EVENT",DE DAZN A EVENT 11
-http://31.43.191.125:8080/restream/restream/134891
-#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN A | EVENT 13" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_A_DE_EVENT_13.png" group-title="DE | DAZN EVENT",DE DAZN A EVENT 13
-http://31.43.191.125:8080/restream/restream/134893
-#EXTINF:-1 tvg-id="" tvg-name="DE: 1-2-3.TV" tvg-logo="https://docdog.top/logo/countries/germany/new/1-2-3_TV_HD.png" group-title="DE | DEUTSCHLAND",DE
-http://31.43.191.125:8080/restream/restream/134911
-#EXTINF:-1 tvg-id="" tvg-name="DE: ANIXE+" tvg-logo="https://docdog.top/logo/countries/germany/new/ANIXE.png" group-title="DE | DEUTSCHLAND",DE ANIXE
-http://31.43.191.125:8080/restream/restream/134914
-#EXTINF:-1 tvg-id="" tvg-name="DE: BR FERNSEHEN SÜD" tvg-logo="https://docdog.top/logo/countries/germany/new/BR_FERNSEHEN_SUD_HD.png" group-title="DE | DEUTSCHLAND",DE BR FERNSEHEN SÜD
-http://31.43.191.125:8080/restream/restream/134918
-#EXTINF:-1 tvg-id="" tvg-name="DE: HANDYSTAR TV" tvg-logo="https://docdog.top/logo/countries/germany/new/HANDYSTAR_TV_HD.png" group-title="DE | DEUTSCHLAND",DE HANDYSTAR TV
-http://31.43.191.125:8080/restream/restream/134938
-#EXTINF:-1 tvg-id="" tvg-name="DE: KIKA" tvg-logo="https://docdog.top/logo/countries/germany/new/KIKA_HD.png" group-title="DE | DEUTSCHLAND",DE KIKA
-http://31.43.191.125:8080/restream/restream/134946
-#EXTINF:-1 tvg-id="" tvg-name="DE: MARCO POLO TV" tvg-logo="https://docdog.top/logo/countries/germany/new/MARCO_POLO_TV_HD.png" group-title="DE | DEUTSCHLAND",DE MARCO POLO TV
-http://31.43.191.125:8080/restream/restream/134953
-#EXTINF:-1 tvg-id="" tvg-name="DE: NDR FS SH" tvg-logo="https://docdog.top/logo/countries/germany/new/NDR_FS_SH_HD.png" group-title="DE | DEUTSCHLAND",DE NDR FS SH
-http://31.43.191.125:8080/restream/restream/134957
-#EXTINF:-1 tvg-id="" tvg-name="DE: PROSIEBEN FUN" tvg-logo="https://docdog.top/logo/countries/germany/new/PROSIEBEN_FUN_HD.png" group-title="DE | DEUTSCHLAND",DE PROSIEBEN FUN
-http://31.43.191.125:8080/restream/restream/134966
-#EXTINF:-1 tvg-id="" tvg-name="DE: PROSIEBEN" tvg-logo="https://docdog.top/logo/countries/germany/new/PROSIEBEN_HD.png" group-title="DE | DEUTSCHLAND",DE PROSIEBEN
-http://31.43.191.125:8080/restream/restream/134967
-#EXTINF:-1 tvg-id="" tvg-name="DE: RTLZWEI" tvg-logo="https://docdog.top/logo/countries/germany/new/RTLZWEI_HD.png" group-title="DE | DEUTSCHLAND",DE RTLZWEI
-http://31.43.191.125:8080/restream/restream/134976
-#EXTINF:-1 tvg-id="" tvg-name="DE: RTLUP" tvg-logo="https://docdog.top/logo/countries/germany/new/RTLUP_HD.png" group-title="DE | DEUTSCHLAND",DE RTLUP
-http://31.43.191.125:8080/restream/restream/134977
-#EXTINF:-1 tvg-id="" tvg-name="DE: SAT.1" tvg-logo="https://docdog.top/logo/countries/germany/new/SAT_1_HD.png" group-title="DE | DEUTSCHLAND",DE SAT 1
-http://31.43.191.125:8080/restream/restream/134982
-#EXTINF:-1 tvg-id="" tvg-name="DE: SR FERNSEHEN" tvg-logo="https://docdog.top/logo/countries/germany/new/SR_FERNSEHEN_HD.png" group-title="DE | DEUTSCHLAND",DE SR FERNSEHEN
-http://31.43.191.125:8080/restream/restream/134986
-#EXTINF:-1 tvg-id="" tvg-name="DE: SUPER RTL" tvg-logo="https://docdog.top/logo/countries/germany/new/SUPER_RTL_HD.png" group-title="DE | DEUTSCHLAND",DE SUPER RTL
-http://31.43.191.125:8080/restream/restream/134987
-#EXTINF:-1 tvg-id="" tvg-name="DE: TLC" tvg-logo="https://docdog.top/logo/countries/germany/new/TLC_HD.png" group-title="DE | DEUTSCHLAND",DE TLC
-http://31.43.191.125:8080/restream/restream/134996
-#EXTINF:-1 tvg-id="" tvg-name="DE: WDR HD DUISBURG" tvg-logo="https://docdog.top/logo/countries/germany/new/WDR_HD_DUISBURG.png" group-title="DE | DEUTSCHLAND",DE WDR DUISBURG
-http://31.43.191.125:8080/restream/restream/135005
-#EXTINF:-1 tvg-id="" tvg-name="DE: WDR HD KÖLN" tvg-logo="https://docdog.top/logo/countries/germany/new/WDR_HD_KOLN.png" group-title="DE | DEUTSCHLAND",DE WDR KÖLN
-http://31.43.191.125:8080/restream/restream/135008
-#EXTINF:-1 tvg-id="" tvg-name="DE: RBB BERLIN" tvg-logo="https://docdog.top/logo/countries/germany/new/RBB_BERLIN_HD.png" group-title="DE | DEUTSCHLAND",DE RBB BERLIN
-http://31.43.191.125:8080/restream/restream/135027
-#EXTINF:-1 tvg-id="" tvg-name="DE: BONGUSTO" tvg-logo="https://docdog.top/logo/countries/germany/new/BONGUSTO_HD.png" group-title="DE | DOKU",DE BONGUSTO
-http://31.43.191.125:8080/restream/restream/135036
-#EXTINF:-1 tvg-id="" tvg-name="DE: CRIME + INVESTIGATION" tvg-logo="https://docdog.top/logo/countries/germany/new/CRIMEINVESTIGATION.png" group-title="DE | DOKU",DE CRIME INVESTIGATION
-http://31.43.191.125:8080/restream/restream/135037
-#EXTINF:-1 tvg-id="" tvg-name="DE: KABEL EINS DOKU" tvg-logo="https://docdog.top/logo/countries/germany/new/KABEL_EINS_DOKU_HD.png" group-title="DE | DOKU",DE KABEL EINS DOKU
-http://31.43.191.125:8080/restream/restream/135047
-#EXTINF:-1 tvg-id="" tvg-name="DE: NATGEO" tvg-logo="https://docdog.top/logo/countries/germany/new/NATGEO.png" group-title="DE | DOKU",DE NATGEO
-http://31.43.191.125:8080/restream/restream/135049
-#EXTINF:-1 tvg-id="" tvg-name="DE: DYN | SPORT 6" tvg-logo="https://docdog.top/logo/countries/de/DYN.png" group-title="DE | DYN SPORT",DE DYN SPORT 6
-http://31.43.191.125:8080/restream/restream/135070
-#EXTINF:-1 tvg-id="" tvg-name="DE: EUROSPORT EXTRA 6" tvg-logo="https://docdog.top/logo/countries/germany/new/EUROSPORT_EXTRA_6.png" group-title="DE | EUROSPORT EXTRA",DE EUROSPORT EXTRA 6
-http://31.43.191.125:8080/restream/restream/135105
-#EXTINF:-1 tvg-id="" tvg-name="DE: EURONEWS DEUTSCH" tvg-logo="https://docdog.top/logo/countries/germany/new/EURONEWS_DEUTSCH_HD.png" group-title="DE | NACHRICHTEN",DE EURONEWS DEUTSCH
-http://31.43.191.125:8080/restream/restream/135230
-#EXTINF:-1 tvg-id="" tvg-name="DE: WETTER.COM TV" tvg-logo="https://docdog.top/logo/countries/germany/new/WETTER_COM_TV.png" group-title="DE | NACHRICHTEN",DE TV
-http://31.43.191.125:8080/restream/restream/135240
-#EXTINF:-1 tvg-id="" tvg-name="DE: SAT.1 BAYERN" tvg-logo="https://docdog.top/logo/countries/germany/new/SAT_1_BAYERN.png" group-title="DE | REGIONAL",DE SAT 1 BAYERN
-http://31.43.191.125:8080/restream/restream/135270
-#EXTINF:-1 tvg-id="" tvg-name="DE: RTL+ EVENT 13" tvg-logo="https://docdog.top/logo/countries/germany/new/RTL_EVENT_13_HD.png" group-title="DE | RTL+ LIVE",DE RTL EVENT 13
-http://31.43.191.125:8080/restream/restream/135299
-#EXTINF:-1 tvg-id="" tvg-name="DE: RTL+ EVENT 17" tvg-logo="https://docdog.top/logo/countries/germany/new/RTL_EVENT_17_HD.png" group-title="DE | RTL+ LIVE",DE RTL EVENT 17
-http://31.43.191.125:8080/restream/restream/135303
-#EXTINF:-1 tvg-id="" tvg-name="DE: B | RTL+ EVENT 1" tvg-logo="https://docdog.top/logo/countries/germany/new/B_RTL_EVENT_1_HD.png" group-title="DE | RTL+ LIVE",DE B RTL EVENT 1
-http://31.43.191.125:8080/restream/restream/135316
-#EXTINF:-1 tvg-id="" tvg-name="DE: B | RTL+ EVENT 8" tvg-logo="https://docdog.top/logo/countries/germany/new/B_RTL_EVENT_8_HD.png" group-title="DE | RTL+ LIVE",DE B RTL EVENT 8
-http://31.43.191.125:8080/restream/restream/135323
-#EXTINF:-1 tvg-id="" tvg-name="DE: B | RTL+ EVENT 11" tvg-logo="https://docdog.top/logo/countries/germany/new/B_RTL_EVENT_11_HD.png" group-title="DE | RTL+ LIVE",DE B RTL EVENT 11
-http://31.43.191.125:8080/restream/restream/135326
-#EXTINF:-1 tvg-id="" tvg-name="DE: B | RTL+ EVENT 12" tvg-logo="https://docdog.top/logo/countries/germany/new/B_RTL_EVENT_12_HD.png" group-title="DE | RTL+ LIVE",DE B RTL EVENT 12
-http://31.43.191.125:8080/restream/restream/135327
-#EXTINF:-1 tvg-id="" tvg-name="DE: B | RTL+ EVENT 13" tvg-logo="https://docdog.top/logo/countries/germany/new/B_RTL_EVENT_13_HD.png" group-title="DE | RTL+ LIVE",DE B RTL EVENT 13
-http://31.43.191.125:8080/restream/restream/135328
-#EXTINF:-1 tvg-id="" tvg-name="DE: B | RTL+ EVENT 14" tvg-logo="https://docdog.top/logo/countries/germany/new/B_RTL_EVENT_14_HD.png" group-title="DE | RTL+ LIVE",DE B RTL EVENT 14
-http://31.43.191.125:8080/restream/restream/135329
-#EXTINF:-1 tvg-id="" tvg-name="DE: B | RTL+ EVENT 17" tvg-logo="https://docdog.top/logo/countries/germany/new/B_RTL_EVENT_17_HD.png" group-title="DE | RTL+ LIVE",DE B RTL EVENT 17
-http://31.43.191.125:8080/restream/restream/135332
-#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN BAR 1 HD 720P" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_BAR_1_HD_720P.png" group-title="DE | MIX SPORT HD",DE DAZN BAR 1
-http://31.43.191.125:8080/restream/restream/135336
-#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN BAR 2 HD 720P" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_BAR_2_HD_720P.png" group-title="DE | MIX SPORT HD",DE DAZN BAR 2
-http://31.43.191.125:8080/restream/restream/135337
-#EXTINF:-1 tvg-id="" tvg-name="DE: EUROSPORT 1  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/EUROSPORT_1_720P.png" group-title="DE | MIX SPORT HD",DE EUROSPORT 1
-http://31.43.191.125:8080/restream/restream/135338
-#EXTINF:-1 tvg-id="" tvg-name="DE: EUROSPORT 2  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/EUROSPORT_2_720P.png" group-title="DE | MIX SPORT HD",DE EUROSPORT 2
-http://31.43.191.125:8080/restream/restream/135339
-#EXTINF:-1 tvg-id="" tvg-name="DE: MOTORVISION+ 720P" tvg-logo="https://docdog.top/logo/countries/germany/new/MOTORVISION_720P.png" group-title="DE | MIX SPORT HD",DE MOTORVISION
-http://31.43.191.125:8080/restream/restream/135340
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT F1  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_F1_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT F1
-http://31.43.191.125:8080/restream/restream/135341
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT GOLF  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_GOLF_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT GOLF
-http://31.43.191.125:8080/restream/restream/135342
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT MIX  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_MIX_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT MIX
-http://31.43.191.125:8080/restream/restream/135343
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT NEWS  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_NEWS_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT NEWS
-http://31.43.191.125:8080/restream/restream/135344
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT PREMIER LEAGUE  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_PREMIER_LEAGUE_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT PREMIER LEAGUE
-http://31.43.191.125:8080/restream/restream/135345
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT TENNIS  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_TENNIS_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT TENNIS
-http://31.43.191.125:8080/restream/restream/135346
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT TOP EVENT  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_TOP_EVENT_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT TOP EVENT
-http://31.43.191.125:8080/restream/restream/135347
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 1  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_1_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT 1
-http://31.43.191.125:8080/restream/restream/135348
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 10  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_10_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT 10
-http://31.43.191.125:8080/restream/restream/135349
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 2  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_2_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT 2
-http://31.43.191.125:8080/restream/restream/135350
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 3  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_3_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT 3
-http://31.43.191.125:8080/restream/restream/135351
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 4  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_4_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT 4
-http://31.43.191.125:8080/restream/restream/135352
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 5  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_5_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT 5
-http://31.43.191.125:8080/restream/restream/135353
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 6  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_6_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT 6
-http://31.43.191.125:8080/restream/restream/135354
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 7  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_7_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT 7
-http://31.43.191.125:8080/restream/restream/135355
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 8  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_8_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT 8
-http://31.43.191.125:8080/restream/restream/135356
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 9  720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_9_720P.png" group-title="DE | MIX SPORT HD",DE SKY SPORT 9
-http://31.43.191.125:8080/restream/restream/135357
-#EXTINF:-1 tvg-id="" tvg-name="DE: SPORTDIGITAL1+ 720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SPORTDIGITAL1_720P.png" group-title="DE | MIX SPORT HD",DE SPORTDIGITAL1
-http://31.43.191.125:8080/restream/restream/135358
-#EXTINF:-1 tvg-id="" tvg-name="DE: AUTO MOTOR UND SPORT" tvg-logo="https://docdog.top/logo/countries/germany/new/AUTO_MOTOR_UND_SPORT_HD.png" group-title="DE | MIX SPORT",DE AUTO MOTOR UND SPORT
-http://31.43.191.125:8080/restream/restream/135419
-#EXTINF:-1 tvg-id="" tvg-name="DE: CLIPMYHORSE.TV" tvg-logo="https://docdog.top/logo/countries/germany/new/CLIPMYHORSE_TV.png" group-title="DE | MIX SPORT",DE
-http://31.43.191.125:8080/restream/restream/135420
-#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN FAST" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_FAST.png" group-title="DE | MIX SPORT",DE DAZN FAST
-http://31.43.191.125:8080/restream/restream/135421
-#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN RISE (NUR FRAUEN SPORT)" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_RISE_NUR_FRAUEN_SPORT.png" group-title="DE | MIX SPORT",DE DAZN RISE
-http://31.43.191.125:8080/restream/restream/135422
-#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN 1" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_1_HD.png" group-title="DE | MIX SPORT",DE DAZN 1
-http://31.43.191.125:8080/restream/restream/135423
-#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN 2" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_2_HD.png" group-title="DE | MIX SPORT",DE DAZN 2
-http://31.43.191.125:8080/restream/restream/135424
-#EXTINF:-1 tvg-id="" tvg-name="DE: EUROSPORT 1" tvg-logo="https://docdog.top/logo/countries/germany/new/EUROSPORT_1_HD.png" group-title="DE | MIX SPORT",DE EUROSPORT 1
-http://31.43.191.125:8080/restream/restream/135425
-#EXTINF:-1 tvg-id="" tvg-name="DE: EUROSPORT 2" tvg-logo="https://docdog.top/logo/countries/germany/new/EUROSPORT_2_HD.png" group-title="DE | MIX SPORT",DE EUROSPORT 2
-http://31.43.191.125:8080/restream/restream/135426
-#EXTINF:-1 tvg-id="" tvg-name="DE: MORE THAN SPORTS TV" tvg-logo="https://docdog.top/logo/countries/germany/new/MORE_THAN_SPORTS_TV_HD.png" group-title="DE | MIX SPORT",DE MORE THAN SPORTS TV
-http://31.43.191.125:8080/restream/restream/135430
-#EXTINF:-1 tvg-id="" tvg-name="DE: MOTORVISION+" tvg-logo="https://docdog.top/logo/countries/germany/new/MOTORVISION.png" group-title="DE | MIX SPORT",DE MOTORVISION
-http://31.43.191.125:8080/restream/restream/135431
-#EXTINF:-1 tvg-id="" tvg-name="DE: ORF SPORT+" tvg-logo="https://docdog.top/logo/countries/germany/new/ORF_SPORT_HD.png" group-title="DE | MIX SPORT",DE ORF SPORT
-http://31.43.191.125:8080/restream/restream/135432
-#EXTINF:-1 tvg-id="" tvg-name="DE: SERVUS TV MOTORSPORT" tvg-logo="https://docdog.top/logo/countries/germany/new/SERVUS_TV_MOTORSPORT_HD.png" group-title="DE | MIX SPORT",DE SERVUS TV MOTORSPORT
-http://31.43.191.125:8080/restream/restream/135434
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT F1" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_F1_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT F1
-http://31.43.191.125:8080/restream/restream/135435
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT MIX" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_MIX.png" group-title="DE | MIX SPORT",DE SKY SPORT MIX
-http://31.43.191.125:8080/restream/restream/135437
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT NEWS" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_NEWS_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT NEWS
-http://31.43.191.125:8080/restream/restream/135438
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT PREMIER LEAGUE" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_PREMIER_LEAGUE.png" group-title="DE | MIX SPORT",DE SKY SPORT PREMIER LEAGUE
-http://31.43.191.125:8080/restream/restream/135439
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT TENNIS" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_TENNIS_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT TENNIS
-http://31.43.191.125:8080/restream/restream/135440
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT TOP EVENT" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_TOP_EVENT.png" group-title="DE | MIX SPORT",DE SKY SPORT TOP EVENT
-http://31.43.191.125:8080/restream/restream/135441
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 1" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_1_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT 1
-http://31.43.191.125:8080/restream/restream/135442
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 2" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_2_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT 2
-http://31.43.191.125:8080/restream/restream/135443
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 3" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_3_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT 3
-http://31.43.191.125:8080/restream/restream/135444
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 5" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_5_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT 5
-http://31.43.191.125:8080/restream/restream/135446
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 6" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_6_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT 6
-http://31.43.191.125:8080/restream/restream/135447
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 7" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_7_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT 7
-http://31.43.191.125:8080/restream/restream/135448
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 9" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_9_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT 9
-http://31.43.191.125:8080/restream/restream/135450
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT 10" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_10_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT 10
-http://31.43.191.125:8080/restream/restream/135451
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT AUSTRIA 1" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_AUSTRIA_1_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT AUSTRIA 1
-http://31.43.191.125:8080/restream/restream/135452
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT AUSTRIA 2" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_AUSTRIA_2_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT AUSTRIA 2
-http://31.43.191.125:8080/restream/restream/135453
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT AUSTRIA 3" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_AUSTRIA_3_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT AUSTRIA 3
-http://31.43.191.125:8080/restream/restream/135454
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT AUSTRIA 4" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_AUSTRIA_4_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT AUSTRIA 4
-http://31.43.191.125:8080/restream/restream/135455
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT AUSTRIA 5" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_AUSTRIA_5_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT AUSTRIA 5
-http://31.43.191.125:8080/restream/restream/135456
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT AUSTRIA 6" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_AUSTRIA_6_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT AUSTRIA 6
-http://31.43.191.125:8080/restream/restream/135457
-#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT AUSTRIA 7" tvg-logo="https://docdog.top/logo/countries/germany/new/SKY_SPORT_AUSTRIA_7_HD.png" group-title="DE | MIX SPORT",DE SKY SPORT AUSTRIA 7
-http://31.43.191.125:8080/restream/restream/135458
-#EXTINF:-1 tvg-id="" tvg-name="DE: SPORT 1" tvg-logo="https://docdog.top/logo/countries/germany/new/SPORT1_HD.png" group-title="DE | MIX SPORT",DE SPORT 1
-http://31.43.191.125:8080/restream/restream/135460
-#EXTINF:-1 tvg-id="" tvg-name="DE: SPORTDIGITAL EDGE" tvg-logo="https://docdog.top/logo/countries/germany/new/SPORTDIGITAL_EDGE.png" group-title="DE | MIX SPORT",DE SPORTDIGITAL EDGE
-http://31.43.191.125:8080/restream/restream/135461
-#EXTINF:-1 tvg-id="" tvg-name="DE: SPORTDIGITAL FUSSBALL" tvg-logo="https://docdog.top/logo/countries/germany/new/SPORTDIGITAL_FUSSBALL_HD.png" group-title="DE | MIX SPORT",DE SPORTDIGITAL FUSSBALL
-http://31.43.191.125:8080/restream/restream/135463
-#EXTINF:-1 tvg-id="" tvg-name="DE: WEDO SPORTS" tvg-logo="https://docdog.top/logo/countries/germany/new/WEDO_SPORTS.png" group-title="DE | MIX SPORT",DE WEDO SPORTS
-http://31.43.191.125:8080/restream/restream/135466
-#EXTINF:-1 tvg-id="" tvg-name="DE: ESPORTSONE" tvg-logo="https://docdog.top/logo/countries/germany/new/ESPORTSONE_HD.png" group-title="DE | MIX SPORT",DE ESPORTSONE
-http://31.43.191.125:8080/restream/restream/135470
-#EXTINF:-1 tvg-id="" tvg-name="DE: MS SPORT" tvg-logo="https://docdog.top/logo/countries/germany/new/MS_SPORT.png" group-title="DE | MAGENTA EVENTS",DE MS SPORT
-http://31.43.191.125:8080/restream/restream/142260
-#EXTINF:-1 tvg-id="" tvg-name="DE: MYTEAMTV | SPORT 12" tvg-logo="https://docdog.top/logo/countries/germany/new/SPORT_12_-_MYTEAMTV.png" group-title="DE | MAGENTA EVENTS",DE MYTEAMTV SPORT 12
-http://31.43.191.125:8080/restream/restream/142273
-#EXTINF:-1 tvg-id="" tvg-name="DE: MYTEAMTV | SPORT 13" tvg-logo="https://docdog.top/logo/countries/germany/new/SPORT_13_-_MYTEAMTV.png" group-title="DE | MAGENTA EVENTS",DE MYTEAMTV SPORT 13
-http://31.43.191.125:8080/restream/restream/142274
-#EXTINF:-1 tvg-id="" tvg-name="DE: MYTEAMTV | SPORT 14" tvg-logo="https://docdog.top/logo/countries/germany/new/SPORT_14_-_MYTEAMTV.png" group-title="DE | MAGENTA EVENTS",DE MYTEAMTV SPORT 14
-http://31.43.191.125:8080/restream/restream/142275
-#EXTINF:-1 tvg-id="" tvg-name="DE: Sky Select 5" tvg-logo="https://docdog.top/logo/countries/germany/Sky_Select.png" group-title="DE | CINEMA SERIEN",DE SKY SELECT 5
-http://31.43.191.125:8080/restream/restream/148915
-#EXTINF:-1 tvg-ID="ProSieben.de" tvg-name="|DE| PRO 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/pro-sieben-de.png" group-title="BOUQUET GERMANY",DE PRO 7
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11003
-#EXTINF:-1 tvg-ID="ProSieben.de" tvg-name="|DE| PRO 7 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/pro-sieben-de.png" group-title="BOUQUET GERMANY",DE PRO 7
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11004
-#EXTINF:-1 tvg-ID="DeLuxeMusic.de" tvg-name="|DE| DELUXE MUSIC HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/deluxe-music-de.png" group-title="BOUQUET GERMANY",DE DELUXE MUSIC
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11020
-#EXTINF:-1 tvg-ID="SkyKrimi.de" tvg-name="|DE| SKY KRIMI HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-krimi-alt-de.png" group-title="BOUQUET GERMANY",DE SKY KRIMI
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11022
-#EXTINF:-1 tvg-ID="KabelEinsDoku.de" tvg-name="|DE| KABEL EINS DOKU HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kabel-eins-doku-de.png" group-title="BOUQUET GERMANY",DE KABEL EINS DOKU
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11023
-#EXTINF:-1 tvg-ID="TLC.de" tvg-name="|DE| TLC HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tlc-de.png" group-title="BOUQUET GERMANY",DE TLC
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11024
-#EXTINF:-1 tvg-ID="OUTtv.de" tvg-name="|DE| SERVUS TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/servus-tv-deutchland-de.png" group-title="BOUQUET GERMANY",DE SERVUS TV
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11025
-#EXTINF:-1 tvg-ID="Waidwerk.de" tvg-name="|DE| SKY E! ENTERTAINMENT HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/e-entertainment-uk.png" group-title="BOUQUET GERMANY",DE SKY E ENTERTAINMENT
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11026
-#EXTINF:-1 tvg-ID="AnimalPlanet.de" tvg-name="|DE| ANIMAL PLANET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/animal-planet-de.png" group-title="BOUQUET GERMANY",DE ANIMAL PLANET
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11030
-#EXTINF:-1 tvg-ID="ProSieben.de" tvg-name="|DE| PRO 7 FUN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/pro-sieben-fun-de.png" group-title="BOUQUET GERMANY",DE PRO 7 FUN
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11076
-#EXTINF:-1 tvg-ID="Sixx.de" tvg-name="|DE| SIXX HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sixx-de.png" group-title="BOUQUET GERMANY",DE SIXX
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11077
-#EXTINF:-1 tvg-ID="N24Doku.de" tvg-name="|DE| N24 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/n24-doku-de.png" group-title="BOUQUET GERMANY",DE N24
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11078
-#EXTINF:-1 tvg-ID="ntv.de" tvg-name="|DE| N-TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/n24-doku-de.png" group-title="BOUQUET GERMANY",DE N TV
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11079
-#EXTINF:-1 tvg-ID="RTL.de" tvg-name="|DE| RTL I HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-de.png" group-title="BOUQUET GERMANY",DE RTL I
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11080
-#EXTINF:-1 tvg-ID="RTL2.de" tvg-name="|DE| RTL II HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-zwei-de.png" group-title="BOUQUET GERMANY",DE RTL II
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11081
-#EXTINF:-1 tvg-ID="SuperRTL.de" tvg-name="|DE| SUPER RTL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/rtl-super-de.png" group-title="BOUQUET GERMANY",DE SUPER RTL
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11082
-#EXTINF:-1 tvg-ID="RTLNitro.de" tvg-name="|DE| RTL NITRO HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/nitro-de.png" group-title="BOUQUET GERMANY",DE RTL NITRO
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11083
-#EXTINF:-1 tvg-ID="Vox.de" tvg-name="|DE| VOX HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/vox-de.png" group-title="BOUQUET GERMANY",DE VOX
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11084
-#EXTINF:-1 tvg-ID="Sat1.de" tvg-name="|DE| SAT 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sat-1-de.png" group-title="BOUQUET GERMANY",DE SAT 1
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11085
-#EXTINF:-1 tvg-ID="Sat1Gold.de" tvg-name="|DE| SAT 1 GOLD HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sat-1-gold-alt-de.png" group-title="BOUQUET GERMANY",DE SAT 1 GOLD
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11086
-#EXTINF:-1 tvg-ID="KabelEins.de" tvg-name="|DE| KABEL EINS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kabel-eins-de.png" group-title="BOUQUET GERMANY",DE KABEL EINS
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11087
-#EXTINF:-1 tvg-ID="SkyAction.de" tvg-name="|DE| SKY ONE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-one-alt-de.png" group-title="BOUQUET GERMANY",DE SKY ONE
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11089
-#EXTINF:-1 tvg-ID="NowUS.de" tvg-name="|DE| SKY CINEMA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-cinema-alt-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11090
-#EXTINF:-1 tvg-ID="NowUS.de" tvg-name="|DE| SKY CINEMA 1+ 24 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-cinema-premieren-plus24-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA 1 24
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11092
-#EXTINF:-1 tvg-ID="NowUS.de" tvg-name="|DE| SKY CINEMA 1+ 24 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-cinema-plus24-alt-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA 1 24
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11093
-#EXTINF:-1 tvg-ID="Sat1Comedy.de" tvg-name="|DE| SKY CINEMA EMOTION HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-cinema-action-alt-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA EMOTION
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11094
-#EXTINF:-1 tvg-ID="WarnerTVComedy.de" tvg-name="|DE| SKY CINEMA COMEDY HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-comedy-alt-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA COMEDY
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11095
-#EXTINF:-1 tvg-ID="SkyAtlanticHD.de" tvg-name="|DE| SKY CINEMA ATLANTIC HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-atlantic-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA ATLANTIC
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11096
-#EXTINF:-1 tvg-ID="SkyCinemaFamily.de" tvg-name="|DE| SKY CINEMA FAMILY HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-cinema-family-alt-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA FAMILY
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11021
-#EXTINF:-1 tvg-ID="SkyAction.de" tvg-name="|DE| SKY CINEMA ACTION HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-cinema-action-alt-de.png" group-title="BOUQUET GERMANY",DE SKY CINEMA ACTION
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11097
-#EXTINF:-1 tvg-ID="Sportdigitalscooore.de" tvg-name="|DE| SKY CINEMA HITS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-hits-uk.png" group-title="BOUQUET GERMANY",DE SKY CINEMA HITS
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11098
-#EXTINF:-1 tvg-ID="Waidwerk.de" tvg-name="|DE| SKY NOSTALGIE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-icon-uk.png" group-title="BOUQUET GERMANY",DE SKY NOSTALGIE
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11099
-#EXTINF:-1 tvg-ID="tagesschau24.de" tvg-name="|DE| TAGESSCHAU 24 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tagesschau24-de.png" group-title="BOUQUET GERMANY",DE TAGESSCHAU 24
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11101
-#EXTINF:-1 tvg-ID="SkyAtlanticHD.de" tvg-name="|DE| ARTE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/arte-de.png" group-title="BOUQUET GERMANY",DE ARTE
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11102
-#EXTINF:-1 tvg-ID="Universal.de" tvg-name="|DE| UNIVERSAL CHANNEL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/universal-tv-de.png" group-title="BOUQUET GERMANY",DE UNIVERSAL CHANNEL
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11103
-#EXTINF:-1 tvg-ID="WDRFernsehen.de" tvg-name="|DE| WDR HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/wdr-de.png" group-title="BOUQUET GERMANY",DE WDR
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11105
-#EXTINF:-1 tvg-ID="SWRFernsehen.de" tvg-name="|DE| SWR HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/swr-de.png" group-title="BOUQUET GERMANY",DE SWR
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11106
-#EXTINF:-1 tvg-ID="NDRFernsehen.de" tvg-name="|DE| NDR HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ndr-de.png" group-title="BOUQUET GERMANY",DE NDR
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11107
-#EXTINF:-1 tvg-ID="WarnerTVSerie.de" tvg-name="|DE| TNT SERIE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tnt-serie-de.png" group-title="BOUQUET GERMANY",DE TNT SERIE
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11109
-#EXTINF:-1 tvg-ID="SportdigitalFussball2.de" tvg-name="|DE| TNT COMEDY HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tnt-comedy-de.png" group-title="BOUQUET GERMANY",DE TNT COMEDY
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11110
-#EXTINF:-1 tvg-ID="SciFi.de" tvg-name="|DE| SYFY HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/syfy-de.png" group-title="BOUQUET GERMANY",DE SYFY
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11111
-#EXTINF:-1 tvg-ID="ZDF.de" tvg-name="|DE| ZDF HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-de.png" group-title="BOUQUET GERMANY",DE ZDF
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11112
-#EXTINF:-1 tvg-ID="ZDFinfo.de" tvg-name="|DE| ZDF INFO HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-info-de.png" group-title="BOUQUET GERMANY",DE ZDF INFO
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11113
-#EXTINF:-1 tvg-ID="ZDFneo.de" tvg-name="|DE| ZDF NEO HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-neo-de.png" group-title="BOUQUET GERMANY",DE ZDF NEO
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11114
-#EXTINF:-1 tvg-ID="SkySportAustria.de" tvg-name="|DE| ORF 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/austria/orf1-at.png" group-title="BOUQUET GERMANY",DE ORF 1
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11115
-#EXTINF:-1 tvg-ID="OUTtv.de" tvg-name="|DE| ORF 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/austria/orf2-at.png" group-title="BOUQUET GERMANY",DE ORF 2
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11116
-#EXTINF:-1 tvg-ID="sportdigital.de" tvg-name="|DE| ORF 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/austria/orf3-at.png" group-title="BOUQUET GERMANY",DE ORF 3
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11117
-#EXTINF:-1 tvg-ID="Waidwerk.de" tvg-name="|DE| SONY CHANNEL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sony-channel-de.png" group-title="BOUQUET GERMANY",DE SONY CHANNEL
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11119
-#EXTINF:-1 tvg-ID="RTLPassion.de" tvg-name="|DE| RTL PASSION HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-passion-de.png" group-title="BOUQUET GERMANY",DE RTL PASSION
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11120
-#EXTINF:-1 tvg-ID="AnimalPlanet.de" tvg-name="|DE| SKY PLANET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/planet-de.png" group-title="BOUQUET GERMANY",DE SKY PLANET
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11121
-#EXTINF:-1 tvg-ID="ComedyCentralVIVA.de" tvg-name="|DE| COMEDY CENTRAL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/comedy-central-de.png" group-title="BOUQUET GERMANY",DE COMEDY CENTRAL
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11122
-#EXTINF:-1 tvg-ID="13thStreet.de" tvg-name="|DE| 13TH STREET HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/13th-street-de.png" group-title="BOUQUET GERMANY",DE 13TH STREET
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11123
-#EXTINF:-1 tvg-ID="RTL.de" tvg-name="|DE| RTL LIVING HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-living-de.png" group-title="BOUQUET GERMANY",DE RTL LIVING
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11124
-#EXTINF:-1 tvg-ID="RTLCrime.de" tvg-name="|DE| RTL CRIME HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-crime-de.png" group-title="BOUQUET GERMANY",DE RTL CRIME
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11125
-#EXTINF:-1 tvg-ID="SpiegelGeschichte.de" tvg-name="|DE| SPIEGEL GESCHICHTE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/spiegel-geschichte-de.png" group-title="BOUQUET GERMANY",DE SPIEGEL GESCHICHTE
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11126
-#EXTINF:-1 tvg-ID="Romance.de" tvg-name="|DE| ROMANCE TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/romance-tv-de.png" group-title="BOUQUET GERMANY",DE ROMANCE TV
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11153
-#EXTINF:-1 tvg-ID="phoenix.de" tvg-name="|DE| PHOENIX HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/phoenix-de.png" group-title="BOUQUET GERMANY",DE PHOENIX
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11154
-#EXTINF:-1 tvg-ID="Heimatkanal.de" tvg-name="|DE| HEIMATKANAL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/heimatkanal-de.png" group-title="BOUQUET GERMANY",DE HEIMATKANAL
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11155
-#EXTINF:-1 tvg-ID="ZDF.de" tvg-name="|DE| FOX HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/fox-de.png" group-title="BOUQUET GERMANY",DE FOX
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11156
-#EXTINF:-1 tvg-ID="" tvg-name="|DE| A&E HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/planete-plus-aventure-fr.png" group-title="BOUQUET GERMANY",DE A E
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11157
-#EXTINF:-1 tvg-ID="DasErste.de" tvg-name="|DE| DAS ERSTE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/das-erste-de.png" group-title="BOUQUET GERMANY",DE DAS ERSTE
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11158
-#EXTINF:-1 tvg-ID="Kinowelt.de" tvg-name="|DE| KINO WELT HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kinowelt-de.png" group-title="BOUQUET GERMANY",DE KINO WELT
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11159
-#EXTINF:-1 tvg-ID="SkyCinemaClassics.de" tvg-name="|DE| STINGRAY CLASSICA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/stingray-classica-de.png" group-title="BOUQUET GERMANY",DE STINGRAY CLASSICA
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11160
-#EXTINF:-1 tvg-ID="3sat.de" tvg-name="|DE| 3SAT HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/3sat-de.png" group-title="BOUQUET GERMANY",DE 3SAT
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11161
-#EXTINF:-1 tvg-ID="Waidwerk.de" tvg-name="|DE| AXN HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/axn-white-de.png" group-title="BOUQUET GERMANY",DE AXN
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11162
-#EXTINF:-1 tvg-ID="ARTE.de" tvg-name="|DE| ARTE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/arte-de.png" group-title="BOUQUET GERMANY",DE ARTE
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11163
-#EXTINF:-1 tvg-ID="ARD-alpha.de" tvg-name="|DE| ARD ALPHA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/ard-alpha-de.png" group-title="BOUQUET GERMANY",DE ARD ALPHA
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11164
-#EXTINF:-1 tvg-ID="Anixe.de" tvg-name="|DE| ANIXE HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/anixe-de.png" group-title="BOUQUET GERMANY",DE ANIXE
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11165
-#EXTINF:-1 tvg-ID="Tele5.de" tvg-name="|DE| TELE 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/tele-5-de.png" group-title="BOUQUET GERMANY",DE TELE 5
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11166
-#EXTINF:-1 tvg-ID="tvmainfranken.de" tvg-name="|DE| EURONEWS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/euronews-deutsch-de.png" group-title="BOUQUET GERMANY",DE EURONEWS
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11167
-#EXTINF:-1 tvg-ID="DAZN1.de" tvg-name="|DE| DAZN BAR 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn1-de.png" group-title="BOUQUET GERMANY",DE DAZN BAR 1
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11018
-#EXTINF:-1 tvg-ID="DAZN2.de" tvg-name="|DE| DAZN BAR 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn2-de.png" group-title="BOUQUET GERMANY",DE DAZN BAR 2
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11017
-#EXTINF:-1 tvg-ID="SkySportUHD.de" tvg-name="|DE| SKY SPORT NEWS HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/Sky_Sport_News_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY SPORT NEWS
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11169
-#EXTINF:-1 tvg-ID="SkySportF1.de" tvg-name="|DE| SKY SPORT F1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/2560px-Sky_Sport_F1_-_Logo_2020.svg.png" group-title="BOUQUET GERMANY",DE SKY SPORT F1
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/665030473
-#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sky_Sport_1_DE_Logo_2020.svg/2560px-Sky_Sport_1_DE_Logo_2020.svg.png" group-title="BOUQUET GERMANY",DE SKY SPORT 1
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11170
-#EXTINF:-1 tvg-ID="SkySport2.de" tvg-name="|DE| SKY SPORT 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Sky_Sport_2_DE_Logo_2020.svg/2560px-Sky_Sport_2_DE_Logo_2020.svg.png" group-title="BOUQUET GERMANY",DE SKY SPORT 2
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11171
-#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Sky_Sport_3_DE_Logo_2020.svg/2560px-Sky_Sport_3_DE_Logo_2020.svg.png" group-title="BOUQUET GERMANY",DE SKY SPORT 3
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11172
-#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 4 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Sky_Sport_4_DE_Logo_2020.svg/2560px-Sky_Sport_4_DE_Logo_2020.svg.png" group-title="BOUQUET GERMANY",DE SKY SPORT 4
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11173
-#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 5 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Sky_Sport_5_DE_Logo_2020.svg/2560px-Sky_Sport_5_DE_Logo_2020.svg.png" group-title="BOUQUET GERMANY",DE SKY SPORT 5
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11174
-#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 6 HD" tvg-logo="https://tvmetafiles.alteox.lu/file/tvmeta/uploads/logo-channel-feb96400-81e4-11e9-b43b-9d7b168e6372-250x250.png" group-title="BOUQUET GERMANY",DE SKY SPORT 6
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11175
-#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 7 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/0/04/Sky_Sport_7_HD_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY SPORT 7
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11176
-#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 8 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/0/04/Sky_Sport_7_HD_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY SPORT 8
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11177
-#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 9 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-icon-uk.png" group-title="BOUQUET GERMANY",DE SKY SPORT 9
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11127
-#EXTINF:-1 tvg-ID="" tvg-name="|DE| SKY SPORT 10 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-icon-uk.png" group-title="BOUQUET GERMANY",DE SKY SPORT 10
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11128
-#EXTINF:-1 tvg-ID="SkySportAustria.de" tvg-name="|DE| SKY SPORT AUSTRIA 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-icon-uk.png" group-title="BOUQUET GERMANY",DE SKY SPORT AUSTRIA 1
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11129
-#EXTINF:-1 tvg-ID="Eurosport2.de" tvg-name="|DE| EUROSPORT 2 XTRA HD" tvg-logo="https://ornethd.net/wp-content/uploads/2020/05/40000000215.png" group-title="BOUQUET GERMANY",DE EUROSPORT 2 XTRA
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11133
-#EXTINF:-1 tvg-ID="Sport1HD.de" tvg-name="|DE| SPORT 1+ HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sport1-plus-de.png" group-title="BOUQUET GERMANY",DE SPORT 1
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11131
-#EXTINF:-1 tvg-ID="Eurosport1.de" tvg-name="|DE| EUROSPORT 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/eurosport-1-de.png" group-title="BOUQUET GERMANY",DE EUROSPORT 1
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11132
-#EXTINF:-1 tvg-ID="Eurosport2.de" tvg-name="|DE| EUROSPORT 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/eurosport-2-de.png" group-title="BOUQUET GERMANY",DE EUROSPORT 2
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11029
-#EXTINF:-1 tvg-ID="sportdigital.de" tvg-name="|DE| SPORT DIGITAL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-icon-uk.png" group-title="BOUQUET GERMANY",DE SPORT DIGITAL
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11134
-#EXTINF:-1 tvg-ID="Sport1HD.de" tvg-name="|DE| ORF SPORT PLUS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/austria/orf-sport-plus-at.png" group-title="BOUQUET GERMANY",DE ORF SPORT
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11135
-#EXTINF:-1 tvg-ID="MotorVision.de" tvg-name="|DE| MOTORVISION TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/motorvision-tv-de.png" group-title="BOUQUET GERMANY",DE MOTORVISION TV
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11136
-#EXTINF:-1 tvg-ID="Sport1HD.de" tvg-name="|DE| SPORT 1 US HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sport1-plus-de.png" group-title="BOUQUET GERMANY",DE SPORT 1 US
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11006
-#EXTINF:-1 tvg-ID="MYSPORTS1D.ch" tvg-name="|DE| UPC MYSPORT HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/switzerland/my-sports-un-ch.png" group-title="BOUQUET GERMANY",DE UPC MYSPORT
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11027
-#EXTINF:-1 tvg-ID="SkyBundesliga1.de" tvg-name="|DE| SKY BUNDESLIGA 1 HD" tvg-logo="https://e7.pngegg.com/pngimages/489/415/png-clipart-bundesliga-logo-bundesliga-logo-icons-logos-emojis-football.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 1
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11138
-#EXTINF:-1 tvg-ID="SkyBundesliga2.de" tvg-name="|DE| SKY BUNDESLIGA 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/8/86/Sky_Sport_Bundesliga_2_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 2
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11139
-#EXTINF:-1 tvg-ID="SkyBundesliga3.de" tvg-name="|DE| SKY BUNDESLIGA 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/d/de/Sky_Sport_Bundesliga_3_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 3
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11140
-#EXTINF:-1 tvg-ID="SkyBundesliga4.de" tvg-name="|DE| SKY BUNDESLIGA 4 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/f/f6/Sky_Sport_Bundesliga_4_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 4
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11141
-#EXTINF:-1 tvg-ID="SkyBundesliga5.de" tvg-name="|DE| SKY BUNDESLIGA 5 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/c/cd/Sky_Sport_Bundesliga_5_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 5
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11142
-#EXTINF:-1 tvg-ID="SkyBundesliga6.de" tvg-name="|DE| SKY BUNDESLIGA 6 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/a/ad/Sky_Sport_Bundesliga_6_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 6
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11143
-#EXTINF:-1 tvg-ID="SkyBundesliga7.de" tvg-name="|DE| SKY BUNDESLIGA 7 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/e/eb/Sky_Sport_Bundesliga_7_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 7
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11144
-#EXTINF:-1 tvg-ID="SkyBundesliga8.de" tvg-name="|DE| SKY BUNDESLIGA 8 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/f/f6/Sky_Sport_Bundesliga_4_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 8
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11145
-#EXTINF:-1 tvg-ID="SkyBundesliga9.de" tvg-name="|DE| SKY BUNDESLIGA 9 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/7/70/Sky_Sport_Bundesliga_9_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 9
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11146
-#EXTINF:-1 tvg-ID="SkyBundesliga10.de" tvg-name="|DE| SKY BUNDESLIGA 10 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/2/22/Sky_Sport_Bundesliga_10_Logo_2020.png" group-title="BOUQUET GERMANY",DE SKY BUNDESLIGA 10
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11147
-#EXTINF:-1 tvg-ID="NatGeoHD.de" tvg-name="|DE| NAT GEO HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/national-geographic-de.png" group-title="BOUQUET GERMANY",DE NAT GEO
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11149
-#EXTINF:-1 tvg-ID="NatGeoWild.de" tvg-name="|DE| NAT GEO WILD HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nat-geo-wild-de.png" group-title="BOUQUET GERMANY",DE NAT GEO WILD
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11150
-#EXTINF:-1 tvg-ID="DiscoveryChannel.de" tvg-name="|DE| DISCOVERY CHANNEL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/discovery-channel-de.png" group-title="BOUQUET GERMANY",DE DISCOVERY CHANNEL
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11151
-#EXTINF:-1 tvg-ID="Waidwerk.de" tvg-name="|DE| HISTORY CHANNEL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/history-de.png" group-title="BOUQUET GERMANY",DE HISTORY CHANNEL
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11204
-#EXTINF:-1 tvg-ID="disneychannel.de" tvg-name="|DE| DISNEY XD HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/disney-channel-fr.png" group-title="BOUQUET GERMANY",DE DISNEY XD
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11207
-#EXTINF:-1 tvg-ID="disneychannel.de" tvg-name="|DE| DISNEY JUNIOR HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/disney-jr-fr.png" group-title="BOUQUET GERMANY",DE DISNEY JUNIOR
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11208
-#EXTINF:-1 tvg-ID="disneychannel.de" tvg-name="|DE| DISNEY CHANNEL HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/disney-channel-de.png" group-title="BOUQUET GERMANY",DE DISNEY CHANNEL
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11206
-#EXTINF:-1 tvg-ID="disneychannel.de" tvg-name="|DE| DISNEY CINEMAGIC HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/disney-jr-fr.png" group-title="BOUQUET GERMANY",DE DISNEY CINEMAGIC
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11209
-#EXTINF:-1 tvg-ID="CartoonNetwork.de" tvg-name="|DE| CARTOON NETWORK HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/cartoon-network-de.png" group-title="BOUQUET GERMANY",DE CARTOON NETWORK
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11028
-#EXTINF:-1 tvg-ID="Nickelodeon.de" tvg-name="|DE| NICKELODEON HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nickelodeon-de.png" group-title="BOUQUET GERMANY",DE NICKELODEON
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11210
-#EXTINF:-1 tvg-ID="Waidwerk.de" tvg-name="|DE| BOOMERANG HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/boomerang-de.png" group-title="BOUQUET GERMANY",DE BOOMERANG
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11211
-#EXTINF:-1 tvg-ID="Kika.de" tvg-name="|DE| KIKA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/kika-de.png" group-title="BOUQUET GERMANY",DE KIKA
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11212
-#EXTINF:-1 tvg-ID="Sky Sport Serie A 1" tvg-name="|DE| SKY SELECT 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-select-1-alt-de.png" group-title="BOUQUET GERMANY",DE SKY SELECT 1
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11214
-#EXTINF:-1 tvg-ID="Sky Sport Serie A 2" tvg-name="|DE| SKY SELECT 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-select-2-alt-de.png" group-title="BOUQUET GERMANY",DE SKY SELECT 2
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11215
-#EXTINF:-1 tvg-ID="Sky Sport Serie A 3" tvg-name="|DE| SKY SELECT 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-select-3-alt-de.png" group-title="BOUQUET GERMANY",DE SKY SELECT 3
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11216
-#EXTINF:-1 tvg-ID="Sportdigitalscooore.de" tvg-name="|DE| SKY SELECT 4 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-select-4-alt-de.png" group-title="BOUQUET GERMANY",DE SKY SELECT 4
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11217
-#EXTINF:-1 tvg-ID="Sportdigitalscooore.de" tvg-name="|DE| SKY SELECT 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-select-5-alt-de.png" group-title="BOUQUET GERMANY",DE SKY SELECT 5
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11218
-#EXTINF:-1 tvg-ID="Sky Sport Serie A 1" tvg-name="|DE| SKY SELECT 6 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-select-6-alt-de.png" group-title="BOUQUET GERMANY",DE SKY SELECT 6
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/11219
-#EXTINF:-1 tvg-ID="SuperRTL.de" tvg-name="|DE| RTL PLUS HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-plus-de.png" group-title="BOUQUET GERMANY",DE RTL
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/265013071
-#EXTINF:-1 tvg-ID="MunchenTV.de" tvg-name="|DE| BAYER MUNCHEN TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/munchen-tv-de.png" group-title="BOUQUET GERMANY",DE BAYER MUNCHEN TV
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/265013438
-#EXTINF:-1 tvg-ID="" tvg-name="|DE| MTV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/mtv-de.png" group-title="BOUQUET GERMANY",DE MTV
-http://hdlocal.de:8080/group-sky.ddns.net22/sH6JbvQNHVVD/265013766
-#EXTINF:-1 tvg-id="viasatrec" tvg-name="Viasat History" tvg-logo="https://a.prectv67.lol/uploads/cache/channel_thumb/uploads/png/8ea2619561935fed906ee2278d5fa961.png" group-title="Belgesel",VIASAT HISTORY
-https://proud-river-e20b.pantonum1.workers.dev/viasathistory.m3u8
-#EXTINF:-1 tvg-id="discoverychannel" tvg-name="Discovery Channel" tvg-logo="https://img.dsmartgo.com.tr/content/r/9C/11894/Thumbnail.png" group-title="Belgesel",DISCOVERY CHANNEL
-https://proud-river-e20b.pantonum1.workers.dev/discovery.m3u8
 
 # --- BÜYÜK HAVUZDAN %100 CANLI TÜRKÇE PANELLER --- #
 #EXTINF:-1 tvg-id="" tvg-name="NL: TRT TÜRK" tvg-logo="" group-title="NL | Categorizing",NL TRT TÜRK
